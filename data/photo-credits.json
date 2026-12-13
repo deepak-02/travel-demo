@@ -1,0 +1,416 @@
+[
+  {
+    "path": "assets/hero/aurora-cabin.webp",
+    "title": "Aurora Borealis over Kirkenes, Norway.jpg",
+    "author": "Stefan Stefancik",
+    "source": "https://commons.wikimedia.org/wiki/File:Aurora_Borealis_over_Kirkenes,_Norway.jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "width": 3840,
+    "height": 2563,
+    "originalWidth": 7360,
+    "originalHeight": 4912,
+    "changes": "Converted to WebP and resized without enlargement; displayed with responsive cropping and visual overlays.",
+    "responsive": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  {
+    "path": "assets/destinations/vattavada.webp",
+    "title": "Koviloor-Village of temples-WUS07322.jpg",
+    "author": "Rainer Halama",
+    "source": "https://commons.wikimedia.org/wiki/File:Koviloor-Village_of_temples-WUS07322.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 3840,
+    "height": 2560,
+    "originalWidth": 6000,
+    "originalHeight": 4000,
+    "changes": "Converted to WebP and resized without enlargement; displayed with responsive cropping and visual overlays.",
+    "responsive": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  {
+    "path": "assets/destinations/munnar.webp",
+    "title": "The tea valleys of Munnar, Kerala CSC 0363.jpg",
+    "author": "Soumyaj309",
+    "source": "https://commons.wikimedia.org/wiki/File:The_tea_valleys_of_Munnar,_Kerala_CSC_0363.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 3840,
+    "height": 2560,
+    "originalWidth": 6000,
+    "originalHeight": 4000,
+    "changes": "Converted to WebP and resized without enlargement; displayed with responsive cropping and visual overlays.",
+    "responsive": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  {
+    "path": "assets/destinations/wayanad.webp",
+    "title": "Wayanad Hills.JPG",
+    "author": "Iamjayakumars",
+    "source": "https://commons.wikimedia.org/wiki/File:Wayanad_Hills.JPG",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 3840,
+    "height": 2560,
+    "originalWidth": 5184,
+    "originalHeight": 3456,
+    "changes": "Converted to WebP and resized without enlargement; displayed with responsive cropping and visual overlays.",
+    "responsive": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  {
+    "path": "assets/destinations/alappuzha.webp",
+    "title": "House Boat, Alappuzha, Kerala.jpg",
+    "author": "Shameer Thajudeen",
+    "source": "https://commons.wikimedia.org/wiki/File:House_Boat,_Alappuzha,_Kerala.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 3840,
+    "height": 2560,
+    "originalWidth": 5184,
+    "originalHeight": 3456,
+    "changes": "Converted to WebP and resized without enlargement; displayed with responsive cropping and visual overlays.",
+    "responsive": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  {
+    "path": "assets/destinations/ooty.webp",
+    "title": "Ooty Hills.jpg",
+    "author": "Koti7575",
+    "source": "https://commons.wikimedia.org/wiki/File:Ooty_Hills.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 3840,
+    "height": 2880,
+    "originalWidth": 4032,
+    "originalHeight": 3024,
+    "changes": "Converted to WebP and resized without enlargement; displayed with responsive cropping and visual overlays.",
+    "responsive": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  {
+    "path": "assets/destinations/kodaikanal.webp",
+    "title": "Kodaikanal hills.jpg",
+    "author": "SAHAYA RAJAN S",
+    "source": "https://commons.wikimedia.org/wiki/File:Kodaikanal_hills.jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "width": 3840,
+    "height": 2160,
+    "originalWidth": 4160,
+    "originalHeight": 2340,
+    "changes": "Converted to WebP and resized without enlargement; displayed with responsive cropping and visual overlays.",
+    "responsive": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  {
+    "path": "assets/destinations/coorg.webp",
+    "title": "Coorg landscape.jpg",
+    "author": "Cppfront",
+    "source": "https://commons.wikimedia.org/wiki/File:Coorg_landscape.jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "width": 3024,
+    "height": 4012,
+    "originalWidth": 3024,
+    "originalHeight": 4012,
+    "changes": "Converted to WebP and resized without enlargement; displayed with responsive cropping and visual overlays.",
+    "responsive": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  {
+    "path": "assets/destinations/hampi.webp",
+    "title": "Hemakuta Hill Temples-Hampi.jpg",
+    "author": "Sclickp",
+    "source": "https://commons.wikimedia.org/wiki/File:Hemakuta_Hill_Temples-Hampi.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 3840,
+    "height": 2560,
+    "originalWidth": 6000,
+    "originalHeight": 4000,
+    "changes": "Converted to WebP and resized without enlargement; displayed with responsive cropping and visual overlays.",
+    "responsive": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  {
+    "path": "assets/destinations/goa.webp",
+    "title": "Goa beach view.jpg",
+    "author": "Sajeev0101",
+    "source": "https://commons.wikimedia.org/wiki/File:Goa_beach_view.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 3840,
+    "height": 2880,
+    "originalWidth": 4160,
+    "originalHeight": 3120,
+    "changes": "Converted to WebP and resized without enlargement; displayed with responsive cropping and visual overlays.",
+    "responsive": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  {
+    "path": "assets/destinations/rann-of-kutch.webp",
+    "title": "The rann of kutch.jpg",
+    "author": "Ranjith Kumar Inbasekaran",
+    "source": "https://commons.wikimedia.org/wiki/File:The_rann_of_kutch.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 3840,
+    "height": 2880,
+    "originalWidth": 4608,
+    "originalHeight": 3456,
+    "changes": "Converted to WebP and resized without enlargement; displayed with responsive cropping and visual overlays.",
+    "responsive": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  {
+    "path": "assets/destinations/jaipur.webp",
+    "title": "Amber Fort front view, Jaipur.jpg",
+    "author": "Aparna Mandal",
+    "source": "https://commons.wikimedia.org/wiki/File:Amber_Fort_front_view,_Jaipur.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 3840,
+    "height": 2560,
+    "originalWidth": 4272,
+    "originalHeight": 2848,
+    "changes": "Converted to WebP and resized without enlargement; displayed with responsive cropping and visual overlays.",
+    "responsive": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  {
+    "path": "assets/destinations/jaisalmer.webp",
+    "title": "Jaisalmer Sam Sand Dunes.jpg",
+    "author": "Vijay.dhankahr28",
+    "source": "https://commons.wikimedia.org/wiki/File:Jaisalmer_Sam_Sand_Dunes.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 3840,
+    "height": 2880,
+    "originalWidth": 4000,
+    "originalHeight": 3000,
+    "changes": "Converted to WebP and resized without enlargement; displayed with responsive cropping and visual overlays.",
+    "responsive": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  {
+    "path": "assets/destinations/varanasi.webp",
+    "title": "View of the ghats at Varanasi.jpg",
+    "author": "Vimalinarc",
+    "source": "https://commons.wikimedia.org/wiki/File:View_of_the_ghats_at_Varanasi.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "width": 3840,
+    "height": 2560,
+    "originalWidth": 6000,
+    "originalHeight": 4000,
+    "changes": "Converted to WebP and resized without enlargement; displayed with responsive cropping and visual overlays.",
+    "responsive": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  {
+    "path": "assets/destinations/sikkim.webp",
+    "title": "Mt. Khangchengyao as seen just after Thangu valley, North Sikkim 05.jpg",
+    "author": "Amitabha Gupta",
+    "source": "https://commons.wikimedia.org/wiki/File:Mt._Khangchengyao_as_seen_just_after_Thangu_valley,_North_Sikkim_05.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "width": 3840,
+    "height": 2560,
+    "originalWidth": 6000,
+    "originalHeight": 4000,
+    "changes": "Converted to WebP and resized without enlargement; displayed with responsive cropping and visual overlays.",
+    "responsive": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  {
+    "path": "assets/destinations/meghalaya.webp",
+    "title": "Nohkalikai Waterfalls.jpg",
+    "author": "Prasanta Kr Dutta",
+    "source": "https://commons.wikimedia.org/wiki/File:Nohkalikai_Waterfalls.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 3840,
+    "height": 2560,
+    "originalWidth": 6000,
+    "originalHeight": 4000,
+    "changes": "Converted to WebP and resized without enlargement; displayed with responsive cropping and visual overlays.",
+    "responsive": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  {
+    "path": "assets/destinations/rishikesh.webp",
+    "title": "Scenic View of Rishikesh with Ganga River and Hills in Background.jpg",
+    "author": "Vedrix",
+    "source": "https://commons.wikimedia.org/wiki/File:Scenic_View_of_Rishikesh_with_Ganga_River_and_Hills_in_Background.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 3840,
+    "height": 1792,
+    "originalWidth": 6720,
+    "originalHeight": 3136,
+    "changes": "Converted to WebP and resized without enlargement; displayed with responsive cropping and visual overlays.",
+    "responsive": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  {
+    "path": "assets/destinations/manali.webp",
+    "title": "Manali landscape.jpg",
+    "author": "Anuj.bhargava7",
+    "source": "https://commons.wikimedia.org/wiki/File:Manali_landscape.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 3840,
+    "height": 2880,
+    "originalWidth": 4000,
+    "originalHeight": 3000,
+    "changes": "Converted to WebP and resized without enlargement; displayed with responsive cropping and visual overlays.",
+    "responsive": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  {
+    "path": "assets/destinations/spiti-valley.webp",
+    "title": "NH505 Spiti Kaza Losar Jun18 D72 7800.jpg",
+    "author": "Timothy Gonsalves",
+    "source": "https://commons.wikimedia.org/wiki/File:NH505_Spiti_Kaza_Losar_Jun18_D72_7800.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 3840,
+    "height": 2560,
+    "originalWidth": 6000,
+    "originalHeight": 4000,
+    "changes": "Converted to WebP and resized without enlargement; displayed with responsive cropping and visual overlays.",
+    "responsive": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  {
+    "path": "assets/destinations/ladakh.webp",
+    "title": "Lake Pangong (Pangong Tso) in Ladakh.jpg",
+    "author": "ANKITNARANG297",
+    "source": "https://commons.wikimedia.org/wiki/File:Lake_Pangong_(Pangong_Tso)_in_Ladakh.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 3840,
+    "height": 2381,
+    "originalWidth": 5649,
+    "originalHeight": 3503,
+    "changes": "Converted to WebP and resized without enlargement; displayed with responsive cropping and visual overlays.",
+    "responsive": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  {
+    "path": "assets/destinations/kashmir.webp",
+    "title": "View of Dal lake Srinagar.jpg",
+    "author": "Harvinder Chandigarh",
+    "source": "https://commons.wikimedia.org/wiki/File:View_of_Dal_lake_Srinagar.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "width": 3840,
+    "height": 2880,
+    "originalWidth": 4032,
+    "originalHeight": 3024,
+    "changes": "Converted to WebP and resized without enlargement; displayed with responsive cropping and visual overlays.",
+    "responsive": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  {
+    "path": "assets/destinations/lakshadweep.webp",
+    "title": "Tip Beach Kalpeni.jpg",
+    "author": "Vaikoovery",
+    "source": "https://commons.wikimedia.org/wiki/File:Tip_Beach_Kalpeni.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "width": 3840,
+    "height": 2880,
+    "originalWidth": 4000,
+    "originalHeight": 3000,
+    "changes": "Converted to WebP and resized without enlargement; displayed with responsive cropping and visual overlays.",
+    "responsive": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  {
+    "path": "assets/destinations/andaman.webp",
+    "title": "Radhanagar Beach (Swaraj Dweep), Andaman and Nicobar Island.jpg",
+    "author": "Travelira",
+    "source": "https://commons.wikimedia.org/wiki/File:Radhanagar_Beach_(Swaraj_Dweep),_Andaman_and_Nicobar_Island.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 3840,
+    "height": 2880,
+    "originalWidth": 4608,
+    "originalHeight": 3456,
+    "changes": "Converted to WebP and resized without enlargement; displayed with responsive cropping and visual overlays.",
+    "responsive": [
+      640,
+      1280,
+      1920
+    ]
+  }
+]

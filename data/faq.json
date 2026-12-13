@@ -1,0 +1,22 @@
+[
+  {
+    "q": "How do I book a journey?",
+    "a": "Choose a package and use the WhatsApp or phone button. The organizer confirms dates, final prices and payment details directly."
+  },
+  {
+    "q": "Can I customize an itinerary?",
+    "a": "Yes. Use the general enquiry option to discuss your preferred experience and dates."
+  },
+  {
+    "q": "Are the displayed prices final?",
+    "a": "No. These are fictional starting prices for this demonstration, not live travel quotations."
+  },
+  {
+    "q": "Are transportation and permits included?",
+    "a": "Check the package inclusions and confirm applicable requirements directly with the organizer."
+  },
+  {
+    "q": "Do you accept payments on the website?",
+    "a": "No. This demo has no payment gateway, booking database or online forms."
+  }
+]

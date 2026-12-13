@@ -1,0 +1,442 @@
+{
+  "brand": {
+    "name": "ROAMWILD",
+    "fullName": "Roamwild Travel Collective",
+    "tagline": "Curated Indian expeditions from Kashmir snowlines and Tawang passes to Kerala mist and Goa shores.",
+    "location": "Kashmir · Tawang · Ladakh · Kerala · Tamil Nadu · Goa",
+    "logo": "assets/branding/logo.svg",
+    "demo": true
+  },
+  "theme": {
+    "background": "#070E1B",
+    "surface": "#0F1C32",
+    "deep": "#040812",
+    "text": "#F2F6FA",
+    "muted": "#93A7C2",
+    "accent": "#3DF5A6",
+    "hover": "#16C97E"
+  },
+  "contact": {
+    "phone": null,
+    "whatsapp": null,
+    "displayPhone": "+91 XXXXX XXXXX",
+    "email": null,
+    "social": [
+      { "label": "Instagram", "icon": "instagram", "href": "https://instagram.com" },
+      { "label": "YouTube", "icon": "youtube", "href": "https://youtube.com" },
+      { "label": "X", "icon": "twitter", "href": "https://x.com" },
+      { "label": "Journal", "icon": "globe", "href": "/gallery" }
+    ],
+    "generalMessage": "Hi {brand}! I would like to enquire about an Indian expedition across Kashmir, Ladakh, Tawang, Kerala, Tamil Nadu, or Goa. Could you share available dates and booking details?",
+    "packageMessage": "Hi {brand}! I am interested in {title} – {destination} ({duration}). Could you share available dates, final pricing and booking details?",
+    "demoNotice": "This is a fictional travel website. No real booking is made. Configure a verified business number in data/site.json to activate contact links."
+  },
+  "navigation": [
+    {
+      "label": "Home",
+      "path": "/"
+    },
+    {
+      "label": "Explore",
+      "path": "/explore"
+    },
+    {
+      "label": "Gallery",
+      "path": "/gallery"
+    },
+    {
+      "label": "About",
+      "path": "/about"
+    }
+  ],
+  "hero": {
+    "image": "assets/hero/aurora-cabin.webp",
+    "imageAlt": "Glowing glass cabin beneath green northern lights in deep snow — conceptual hero imagery",
+    "eyebrow": "DISCOVER INDIA · KASHMIR TO KERALA & GOA",
+    "headline": [
+      "Sleep beneath",
+      "the living"
+    ],
+    "accent": "aurora.",
+    "description": "Inspired by wild northern skies, built for India's finest roads—curated journeys across Kashmir, Ladakh, Tawang, Kerala, Tamil Nadu, and Goa.",
+    "panelLabel": "INDIA EXPEDITIONS",
+    "panelCaption": "curated Indian routes",
+    "panelFooter": "HIMALAYAS · GHATS · ISLANDS",
+    "footerLeft": [
+      "34°08'N KASHMIR & LADAKH",
+      "10°05'N KERALA & TAMIL NADU"
+    ],
+    "footerRight": [
+      "27°35'N TAWANG & SIKKIM",
+      "15°29'N GOA & ISLANDS"
+    ],
+    "horizonBar": {
+      "items": [
+        { "label": "NORTH & EAST", "value": "Kashmir · Ladakh · Tawang" },
+        { "label": "SOUTH HILLS", "value": "Kerala · Tamil Nadu" },
+        { "label": "COAST & ISLANDS", "value": "Goa · Lakshadweep · Andaman" }
+      ],
+      "cta": "Explore & Book"
+    },
+    "shortcuts": [
+      {
+        "label": "DESTINATION",
+        "value": "All India",
+        "query": ""
+      },
+      {
+        "label": "EXPERIENCE",
+        "value": "Adventure",
+        "query": "category=Adventure"
+      },
+      {
+        "label": "HORIZON",
+        "value": "North & Snow",
+        "query": "region=North%20India"
+      }
+    ]
+  },
+  "home": {
+    "introEyebrow": "01 / ACROSS INDIA",
+    "introTitle": "From misty southern hills to high Himalayan snowlines.",
+    "introText": "We craft slower journeys across India—linking Kashmir houseboats, Ladakh passes, Tawang & Sikkim valleys, Kerala tea estates, Tamil Nadu peaks, and Goa beaches.",
+    "introImage": "assets/destinations/munnar.webp",
+    "introImageAlt": "Tea plantations in Munnar, Kerala",
+    "particleWord": "ROAMWILD",
+    "cabins": {
+      "eyebrow": "01 / PINNED INDIA WALK",
+      "title": "From Kashmir valleys to Goa shores.",
+      "description": "Walk sideways across six signature Indian landscapes—Himalayan glaciers, eastern cloud passes, Nilgiri mist, and sunlit western beaches.",
+      "items": [
+        {
+          "index": "01",
+          "name": "Kashmir · Dal & Gulmarg",
+          "location": "Jammu & Kashmir · 1,585 m",
+          "caption": "Cedar houseboats and pine slopes dusted in snow.",
+          "detail": "Sunrise shikaras across mirror-still Dal Lake, saffron meadows, and quiet Mughal garden trails.",
+          "image": "assets/destinations/kashmir.webp",
+          "link": "/package/kashmir"
+        },
+        {
+          "index": "02",
+          "name": "Ladakh · Pangong Tso",
+          "location": "Ladakh · 4,350 m",
+          "caption": "Cobalt glacial lakes framed by crisp desert peaks.",
+          "detail": "High-altitude passes, whitewashed monasteries, and vast star-lit skies above Pangong.",
+          "image": "assets/destinations/ladakh.webp",
+          "link": "/package/ladakh"
+        },
+        {
+          "index": "03",
+          "name": "Tawang & Sikkim Ridges",
+          "location": "Eastern Himalayas · 4,100 m",
+          "caption": "Prayer flags fluttering over misty alpine passes.",
+          "detail": "Cloud-wrapped mountain roads linking Sikkim valleys, Sela-style high ridges, and monastery towns toward Tawang.",
+          "image": "assets/destinations/sikkim.webp",
+          "link": "/package/sikkim"
+        },
+        {
+          "index": "04",
+          "name": "Kerala · Munnar & Backwaters",
+          "location": "Kerala · Western Ghats",
+          "caption": "Emerald tea ridges rolling down to tranquil lagoons.",
+          "detail": "Morning mist over Munnar hills paired with unhurried houseboat evenings in Alappuzha.",
+          "image": "assets/destinations/munnar.webp",
+          "link": "/package/munnar"
+        },
+        {
+          "index": "05",
+          "name": "Tamil Nadu · Ooty & Kodaikanal",
+          "location": "Tamil Nadu · Nilgiris",
+          "caption": "Cool eucalyptus valleys and cloud-draped shola forests.",
+          "detail": "Botanical trails, heritage mountain railways, and quiet cliffside viewpoints above the plains.",
+          "image": "assets/destinations/ooty.webp",
+          "link": "/package/ooty"
+        },
+        {
+          "index": "06",
+          "name": "Goa · Coastal Escapes",
+          "location": "Goa · Arabian Sea",
+          "caption": "Palm-fringed coves, laterite forts, and golden dusk.",
+          "detail": "Unhurried south-coast beaches, quiet river estuaries, and Portuguese-era village lanes.",
+          "image": "assets/destinations/goa.webp",
+          "link": "/package/goa"
+        }
+      ]
+    },
+    "forecast": {
+      "eyebrow": "02 / INDIA BY THE NUMBERS",
+      "title": "One subcontinent. Every horizon in reach.",
+      "description": "Twenty-two curated routes spanning snowbound Himalayan passes, northeastern cloud forests, southern ghats, and coral islands.",
+      "status": "KASHMIR · TAWANG · LADAKH · KERALA · TAMIL NADU · GOA",
+      "stats": [
+        {
+          "index": "01",
+          "value": 22,
+          "decimals": 0,
+          "suffix": "",
+          "label": "Curated Journeys",
+          "detail": "Across peaks, backwaters, deserts & coasts"
+        },
+        {
+          "index": "02",
+          "value": 5359,
+          "decimals": 0,
+          "suffix": " m",
+          "label": "Highest Pass Elevation",
+          "detail": "Ladakh & Spiti Himalayan crossings"
+        },
+        {
+          "index": "03",
+          "value": 14,
+          "decimals": 0,
+          "suffix": "+",
+          "label": "States & Territories",
+          "detail": "Kashmir, Kerala, Tamil Nadu, Goa & East"
+        },
+        {
+          "index": "04",
+          "value": 5,
+          "decimals": 0,
+          "suffix": "",
+          "label": "Distinct Biomes",
+          "detail": "Alpine, rainforest, desert, ghats & reef"
+        }
+      ]
+    },
+    "experiences": {
+      "eyebrow": "03 / SIGNATURE INDIAN EXPERIENCES",
+      "title": "Slow days from mountain passes to sunlit coasts.",
+      "description": "An asymmetric rhythm of high Himalayan roads, monsoon waterfalls, southern tea ridges, and coastal stillness.",
+      "items": [
+        {
+          "id": "spiti-ladakh",
+          "index": "01",
+          "tag": "HIGH HIMALAYAS",
+          "title": "Ladakh, Kashmir & Spiti Roads",
+          "caption": "Traverse dramatic high-altitude passes, turquoise glacial lakes, and ancient cliffside monasteries.",
+          "image": "assets/destinations/spiti-valley.webp",
+          "link": "/package/spiti-valley"
+        },
+        {
+          "id": "tawang-east",
+          "index": "02",
+          "tag": "NORTHEAST INDIA",
+          "title": "Tawang, Sikkim & Cloud Valleys",
+          "caption": "Follow waterfall-carved canyons in Meghalaya and snow-rimmed eastern ridges toward Tawang and Sikkim.",
+          "image": "assets/destinations/meghalaya.webp",
+          "link": "/package/meghalaya"
+        },
+        {
+          "id": "kerala-backwaters",
+          "index": "03",
+          "tag": "KERALA",
+          "title": "Alappuzha & Munnar Tea Trails",
+          "caption": "Drift along palm-lined backwaters at sunrise after quiet mornings in mist-covered spice hills.",
+          "image": "assets/destinations/alappuzha.webp",
+          "link": "/package/alappuzha"
+        },
+        {
+          "id": "tamilnadu-hills",
+          "index": "04",
+          "tag": "TAMIL NADU",
+          "title": "Ooty & Kodaikanal Mist Ridges",
+          "caption": "Walk pine-scented Nilgiri trails, historic hill towns, and crisp viewpoint ridges above the clouds.",
+          "image": "assets/destinations/kodaikanal.webp",
+          "link": "/package/kodaikanal"
+        },
+        {
+          "id": "goa-coast",
+          "index": "05",
+          "tag": "WEST COAST",
+          "title": "Goa Coves & Island Lagoons",
+          "caption": "Slow coastal evenings along quiet Konkan beaches, coral reefs in Lakshadweep, and Andaman bays.",
+          "image": "assets/destinations/goa.webp",
+          "link": "/package/goa"
+        }
+      ]
+    },
+    "featuredEyebrow": "04 / FEATURED INDIAN JOURNEYS",
+    "featuredTitle": "Experiences worth travelling for.",
+    "featuredText": "Handpicked stays and overland routes across Kashmir, Ladakh, Sikkim, Kerala, Tamil Nadu, and Goa.",
+    "regionsEyebrow": "05 / CURATED INDIAN REGIONS",
+    "regionsTitle": "One country. Endless worlds.",
+    "regionsText": "Follow the journey from emerald Kerala & Tamil Nadu hills to Goa coasts, Tawang-style eastern clouds, and Ladakh's snow frontier.",
+    "regions": [
+      {
+        "name": "Kerala & Tamil Nadu",
+        "region": "South India",
+        "rating": "4.9",
+        "image": "assets/destinations/vattavada.webp",
+        "detail": "Munnar & Vattavada tea hills, Ooty & Kodaikanal peaks, and Alappuzha backwaters."
+      },
+      {
+        "name": "Goa & Rajasthan",
+        "region": "West India",
+        "rating": "4.8",
+        "image": "assets/destinations/jaisalmer.webp",
+        "detail": "Golden Goa coastlines, Rann of Kutch salt flats, and timeless Jaipur & Jaisalmer forts."
+      },
+      {
+        "name": "Tawang, Sikkim & Clouds",
+        "region": "Northeast India",
+        "rating": "4.9",
+        "image": "assets/destinations/meghalaya.webp",
+        "detail": "Sikkim Himalayan ridges, Meghalaya waterfalls, and eastern trails toward Tawang."
+      },
+      {
+        "name": "Kashmir & Ladakh",
+        "region": "North India",
+        "rating": "5.0",
+        "image": "assets/destinations/ladakh.webp",
+        "detail": "Dal Lake houseboats, Pangong Tso, Spiti Valley passes, and Manali snowlines."
+      },
+      {
+        "name": "Lakshadweep & Andaman",
+        "region": "Islands",
+        "rating": "4.9",
+        "image": "assets/destinations/lakshadweep.webp",
+        "detail": "Luminous coral lagoons, white-sand coves, and tranquil island escapes."
+      }
+    ],
+    "quote": {
+      "eyebrow": "TRAVELLER JOURNAL · INDIA CIRCUIT",
+      "text": "Watching morning mist lift off Dal Lake in Kashmir and standing beside Pangong in Ladakh felt like crossing two different worlds in one week.",
+      "author": "Freja & Arjun Mehta",
+      "meta": "Kashmir & Ladakh Overland · Roamwild Collective",
+      "image": "assets/destinations/ladakh.webp"
+    },
+    "galleryEyebrow": "06 / MOMENTS THAT STAY",
+    "galleryTitle": "Frames from across India.",
+    "galleryText": "A glass-framed visual collection from tea ridges, Himalayan passes, desert dunes, and island lagoons.",
+    "whyEyebrow": "07 / TRAVEL WITH PURPOSE",
+    "whyTitle": "Built around the journey.",
+    "values": [
+      {
+        "title": "Thoughtful itineraries",
+        "text": "Unhurried pacing across high passes, misty hill stations, and quiet coastal towns.",
+        "icon": "compass"
+      },
+      {
+        "title": "Human connection",
+        "text": "Speak directly with real Indian trip planners and local hosts—never a booking bot.",
+        "icon": "users"
+      },
+      {
+        "title": "Your kind of adventure",
+        "text": "Explore couple, family, and small-group routes from Kashmir and Tawang to Kerala and Goa.",
+        "icon": "mountain"
+      }
+    ],
+    "galleryIds": [
+      "kashmir",
+      "ladakh",
+      "sikkim",
+      "munnar",
+      "ooty",
+      "goa"
+    ]
+  },
+  "pages": {
+    "explore": {
+      "eyebrow": "THE INDIA COLLECTION",
+      "title": "Find your kind of wild.",
+      "description": "Explore our illustrative collection of journeys across Kashmir, Ladakh, Sikkim, Kerala, Tamil Nadu, Goa, and the islands.",
+      "image": "assets/destinations/ladakh.webp"
+    },
+    "gallery": {
+      "eyebrow": "THE VISUAL JOURNAL",
+      "title": "Places that stay with you.",
+      "description": "A frosted-glass photographic journal of Indian mountains, backwaters, deserts, and coasts.",
+      "image": "assets/destinations/andaman.webp"
+    },
+    "about": {
+      "eyebrow": "THE PEOPLE BEHIND ROAMWILD",
+      "title": "Travel changes us.",
+      "description": "A fictional collective of curious explorers, inspired by the sheer diversity of India.",
+      "image": "assets/destinations/coorg.webp",
+      "storyTitle": "Born in Kerala. Built for every Indian road.",
+      "story": "Roamwild is a demonstration brand for independent Indian travel organizers. The concept brings together personal guidance, thoughtfully curated routes from Kashmir and Tawang to Tamil Nadu and Goa, and direct, uncomplicated enquiries."
+    },
+    "notFound": {
+      "title": "The trail ends here.",
+      "description": "This journey could not be found. Explore our collection instead."
+    }
+  },
+  "enquiry": {
+    "eyebrow": "PLAN YOUR INDIAN ROUTE",
+    "title": "Where in India are we going next?",
+    "description": "Kashmir, Ladakh, Tawang, Kerala, Tamil Nadu, or Goa—tell us which landscape calls to you and we will shape the route.",
+    "image": "assets/destinations/kashmir.webp"
+  },
+  "labels": {
+    "plan": "Plan a trip",
+    "explore": "Explore journeys",
+    "all": "All",
+    "allRegions": "All regions",
+    "allCategories": "All experiences",
+    "regions": "Regions",
+    "experiences": "Experiences",
+    "viewJourney": "Learn more",
+    "viewAll": "View all journeys",
+    "gallery": "Explore gallery",
+    "whatsapp": "Enquire on WhatsApp",
+    "call": "Call our team",
+    "starting": "Starting from",
+    "perPerson": "/ person",
+    "days": "days",
+    "nights": "nights",
+    "results": "journeys",
+    "clear": "Clear filters",
+    "noResults": "No journeys match these filters.",
+    "highlights": "Journey highlights",
+    "itinerary": "Day-by-day itinerary",
+    "included": "Inclusions",
+    "excluded": "Exclusions",
+    "notes": "Before you travel",
+    "related": "Similar journeys",
+    "details": "Journey details",
+    "galleryTitle": "Gallery",
+    "faq": "Frequently asked questions",
+    "team": "Meet the collective",
+    "contact": "Booking & enquiries",
+    "demo": "DEMO WEBSITE",
+    "close": "Close",
+    "prev": "Previous",
+    "next": "Next",
+    "copy": "Copy enquiry",
+    "copied": "Copied",
+    "back": "Back to explore",
+    "menu": "Menu",
+    "skip": "Skip to content",
+    "footer": "Fictional demo · Sample Indian packages and prices · Photo credits",
+    "readMore": "Our story",
+    "packageDemo": "Illustrative starting price; final quote and availability must be confirmed.",
+    "filters": "Filter journeys",
+    "photoLabel": "Destination photograph",
+    "demoContact": "Demo contact preview",
+    "phoneUnavailable": "No verified phone number is configured for this demo.",
+    "enquiryPreview": "Your enquiry message",
+    "loading": "Preparing the journey…",
+    "loadError": "Unable to load the local content files. Start the included local server and retry.",
+    "home": "Home",
+    "faqEyebrow": "FAQ",
+    "variants": "Package options",
+    "galleryViewer": "Gallery viewer",
+    "navAria": "Main navigation",
+    "footerAria": "Footer navigation",
+    "photoCredits": "Photography credits",
+    "missingPhoto": "Photo not imported",
+    "menuClose": "Close menu",
+    "closeViewer": "Close gallery viewer"
+  },
+  "seo": {
+    "title": "Roamwild | Explore India",
+    "description": "A cinematic Indian travel collective demo with 22 curated journeys across Kashmir, Ladakh, Sikkim, Kerala, Tamil Nadu, Goa, and the islands."
+  },
+  "motion": {
+    "webgl": true,
+    "particles": true,
+    "parallax": true
+  }
+}

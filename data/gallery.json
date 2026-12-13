@@ -1,0 +1,178 @@
+[
+  {
+    "id": "vattavada",
+    "title": "Vattavada",
+    "category": "South India",
+    "image": "assets/destinations/vattavada.webp",
+    "alt": "Landscape in Vattavada",
+    "caption": "Tea country"
+  },
+  {
+    "id": "munnar",
+    "title": "Munnar",
+    "category": "South India",
+    "image": "assets/destinations/munnar.webp",
+    "alt": "Landscape in Munnar",
+    "caption": "Tea gardens"
+  },
+  {
+    "id": "wayanad",
+    "title": "Wayanad",
+    "category": "South India",
+    "image": "assets/destinations/wayanad.webp",
+    "alt": "Landscape in Wayanad",
+    "caption": "Forest trails"
+  },
+  {
+    "id": "alappuzha",
+    "title": "Alappuzha",
+    "category": "South India",
+    "image": "assets/destinations/alappuzha.webp",
+    "alt": "Landscape in Alappuzha",
+    "caption": "Backwater cruise"
+  },
+  {
+    "id": "ooty",
+    "title": "Ooty",
+    "category": "South India",
+    "image": "assets/destinations/ooty.webp",
+    "alt": "Landscape in Ooty",
+    "caption": "Botanical gardens"
+  },
+  {
+    "id": "kodaikanal",
+    "title": "Kodaikanal",
+    "category": "South India",
+    "image": "assets/destinations/kodaikanal.webp",
+    "alt": "Landscape in Kodaikanal",
+    "caption": "Pine forests"
+  },
+  {
+    "id": "coorg",
+    "title": "Coorg",
+    "category": "South India",
+    "image": "assets/destinations/coorg.webp",
+    "alt": "Landscape in Coorg",
+    "caption": "Coffee estates"
+  },
+  {
+    "id": "hampi",
+    "title": "Hampi",
+    "category": "South India",
+    "image": "assets/destinations/hampi.webp",
+    "alt": "Landscape in Hampi",
+    "caption": "Historic ruins"
+  },
+  {
+    "id": "goa",
+    "title": "Goa",
+    "category": "West India",
+    "image": "assets/destinations/goa.webp",
+    "alt": "Landscape in Goa",
+    "caption": "Beaches"
+  },
+  {
+    "id": "rann-of-kutch",
+    "title": "Rann of Kutch",
+    "category": "West India",
+    "image": "assets/destinations/rann-of-kutch.webp",
+    "alt": "Landscape in Rann of Kutch",
+    "caption": "Salt desert"
+  },
+  {
+    "id": "jaipur",
+    "title": "Jaipur",
+    "category": "West India",
+    "image": "assets/destinations/jaipur.webp",
+    "alt": "Landscape in Jaipur",
+    "caption": "Forts"
+  },
+  {
+    "id": "jaisalmer",
+    "title": "Jaisalmer",
+    "category": "West India",
+    "image": "assets/destinations/jaisalmer.webp",
+    "alt": "Landscape in Jaisalmer",
+    "caption": "Desert dunes"
+  },
+  {
+    "id": "varanasi",
+    "title": "Varanasi",
+    "category": "North India",
+    "image": "assets/destinations/varanasi.webp",
+    "alt": "Landscape in Varanasi",
+    "caption": "Riverfront ghats"
+  },
+  {
+    "id": "sikkim",
+    "title": "Sikkim",
+    "category": "Northeast India",
+    "image": "assets/destinations/sikkim.webp",
+    "alt": "Landscape in Sikkim",
+    "caption": "Mountain panoramas"
+  },
+  {
+    "id": "meghalaya",
+    "title": "Meghalaya",
+    "category": "Northeast India",
+    "image": "assets/destinations/meghalaya.webp",
+    "alt": "Landscape in Meghalaya",
+    "caption": "Waterfalls"
+  },
+  {
+    "id": "rishikesh",
+    "title": "Rishikesh",
+    "category": "North India",
+    "image": "assets/destinations/rishikesh.webp",
+    "alt": "Landscape in Rishikesh",
+    "caption": "River views"
+  },
+  {
+    "id": "manali",
+    "title": "Manali",
+    "category": "North India",
+    "image": "assets/destinations/manali.webp",
+    "alt": "Landscape in Manali",
+    "caption": "Valley views"
+  },
+  {
+    "id": "spiti-valley",
+    "title": "Spiti Valley",
+    "category": "North India",
+    "image": "assets/destinations/spiti-valley.webp",
+    "alt": "Landscape in Spiti Valley",
+    "caption": "High desert"
+  },
+  {
+    "id": "ladakh",
+    "title": "Ladakh",
+    "category": "North India",
+    "image": "assets/destinations/ladakh.webp",
+    "alt": "Landscape in Ladakh",
+    "caption": "High-altitude landscapes"
+  },
+  {
+    "id": "kashmir",
+    "title": "Kashmir",
+    "category": "North India",
+    "image": "assets/destinations/kashmir.webp",
+    "alt": "Landscape in Kashmir",
+    "caption": "Lakes"
+  },
+  {
+    "id": "lakshadweep",
+    "title": "Lakshadweep",
+    "category": "Islands",
+    "image": "assets/destinations/lakshadweep.webp",
+    "alt": "Landscape in Lakshadweep",
+    "caption": "Turquoise lagoons"
+  },
+  {
+    "id": "andaman",
+    "title": "Andaman",
+    "category": "Islands",
+    "image": "assets/destinations/andaman.webp",
+    "alt": "Landscape in Andaman",
+    "caption": "Beaches"
+  }
+]

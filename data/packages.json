@@ -1,0 +1,1451 @@
+[
+  {
+    "id": "vattavada",
+    "destination": "Vattavada",
+    "state": "Kerala",
+    "region": "South India",
+    "title": "Into the Mist",
+    "durationDays": 2,
+    "durationNights": 1,
+    "price": 1500,
+    "categories": [
+      "Mountains",
+      "Camping",
+      "Couples"
+    ],
+    "highlights": [
+      "Tea country",
+      "Village walks",
+      "Campfire"
+    ],
+    "image": "assets/destinations/vattavada.webp",
+    "imageAlt": "Landscape in Vattavada",
+    "gallery": [
+      "assets/destinations/vattavada.webp"
+    ],
+    "summary": "Discover Vattavada at your own pace, with tea country, village walks and thoughtfully planned time to explore.",
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Day 1",
+        "description": "Arrive and settle into your hillside stay. Explore the village lanes."
+      },
+      {
+        "day": 2,
+        "title": "Day 2",
+        "description": "Watch the morning mist, enjoy breakfast and return."
+      }
+    ],
+    "inclusions": [
+      "Illustrative accommodation plan",
+      "Trip coordination",
+      "Selected experiences as agreed with organizer"
+    ],
+    "exclusions": [
+      "Flights or rail tickets unless agreed",
+      "Personal expenses and optional activities",
+      "Permits and transfers unless confirmed"
+    ],
+    "notes": [
+      "Sample itinerary and starting price; subject to organizer confirmation.",
+      "Travel, accessibility and weather conditions may affect the itinerary.",
+      "All group and couple prices are illustrative, with final occupancy and inclusions confirmed by the organizer."
+    ],
+    "featured": false,
+    "variants": [
+      {
+        "label": "Group package",
+        "price": 1500,
+        "unit": "/ person"
+      },
+      {
+        "label": "Couple package",
+        "price": 4000,
+        "unit": "/ couple"
+      }
+    ],
+    "rating": 4.9
+  },
+  {
+    "id": "munnar",
+    "destination": "Munnar",
+    "state": "Kerala",
+    "region": "South India",
+    "title": "Hills of Tranquility",
+    "durationDays": 3,
+    "durationNights": 2,
+    "price": 5499,
+    "categories": [
+      "Mountains",
+      "Couples",
+      "Family"
+    ],
+    "highlights": [
+      "Tea gardens",
+      "Mountain viewpoints",
+      "Waterfalls"
+    ],
+    "image": "assets/destinations/munnar.webp",
+    "imageAlt": "Landscape in Munnar",
+    "gallery": [
+      "assets/destinations/munnar.webp"
+    ],
+    "summary": "Discover Munnar at your own pace, with tea gardens, mountain viewpoints and thoughtfully planned time to explore.",
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Day 1",
+        "description": "Arrive in Munnar and explore tea country."
+      },
+      {
+        "day": 2,
+        "title": "Day 2",
+        "description": "Visit scenic viewpoints and a waterfall, subject to access."
+      },
+      {
+        "day": 3,
+        "title": "Day 3",
+        "description": "Enjoy a relaxed breakfast before departure."
+      }
+    ],
+    "inclusions": [
+      "Illustrative accommodation plan",
+      "Trip coordination",
+      "Selected experiences as agreed with organizer"
+    ],
+    "exclusions": [
+      "Flights or rail tickets unless agreed",
+      "Personal expenses and optional activities",
+      "Permits and transfers unless confirmed"
+    ],
+    "notes": [
+      "Sample itinerary and starting price; subject to organizer confirmation.",
+      "Travel, accessibility and weather conditions may affect the itinerary."
+    ],
+    "featured": true,
+    "rating": 4.9
+  },
+  {
+    "id": "wayanad",
+    "destination": "Wayanad",
+    "state": "Kerala",
+    "region": "South India",
+    "title": "Wilderness Calling",
+    "durationDays": 3,
+    "durationNights": 2,
+    "price": 5999,
+    "categories": [
+      "Mountains",
+      "Adventure",
+      "Camping"
+    ],
+    "highlights": [
+      "Forest trails",
+      "Waterfalls",
+      "Local heritage"
+    ],
+    "image": "assets/destinations/wayanad.webp",
+    "imageAlt": "Landscape in Wayanad",
+    "gallery": [
+      "assets/destinations/wayanad.webp"
+    ],
+    "summary": "Discover Wayanad at your own pace, with forest trails, waterfalls and thoughtfully planned time to explore.",
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Day 1",
+        "description": "Settle into a forest-edge stay."
+      },
+      {
+        "day": 2,
+        "title": "Day 2",
+        "description": "Explore accessible trails and local viewpoints."
+      },
+      {
+        "day": 3,
+        "title": "Day 3",
+        "description": "Spend a slow morning in the hills before returning."
+      }
+    ],
+    "inclusions": [
+      "Illustrative accommodation plan",
+      "Trip coordination",
+      "Selected experiences as agreed with organizer"
+    ],
+    "exclusions": [
+      "Flights or rail tickets unless agreed",
+      "Personal expenses and optional activities",
+      "Permits and transfers unless confirmed"
+    ],
+    "notes": [
+      "Sample itinerary and starting price; subject to organizer confirmation.",
+      "Travel, accessibility and weather conditions may affect the itinerary."
+    ],
+    "featured": false,
+    "rating": 4.8
+  },
+  {
+    "id": "alappuzha",
+    "destination": "Alappuzha",
+    "state": "Kerala",
+    "region": "South India",
+    "title": "Backwater Bliss",
+    "durationDays": 2,
+    "durationNights": 1,
+    "price": 4499,
+    "categories": [
+      "Water",
+      "Couples",
+      "Family"
+    ],
+    "highlights": [
+      "Backwater cruise",
+      "Village scenery",
+      "Kerala cuisine"
+    ],
+    "image": "assets/destinations/alappuzha.webp",
+    "imageAlt": "Landscape in Alappuzha",
+    "gallery": [
+      "assets/destinations/alappuzha.webp"
+    ],
+    "summary": "Discover Alappuzha at your own pace, with backwater cruise, village scenery and thoughtfully planned time to explore.",
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Day 1",
+        "description": "Arrive and enjoy a backwater experience."
+      },
+      {
+        "day": 2,
+        "title": "Day 2",
+        "description": "Explore the waterside at sunrise and depart."
+      }
+    ],
+    "inclusions": [
+      "Illustrative accommodation plan",
+      "Trip coordination",
+      "Selected experiences as agreed with organizer"
+    ],
+    "exclusions": [
+      "Flights or rail tickets unless agreed",
+      "Personal expenses and optional activities",
+      "Permits and transfers unless confirmed"
+    ],
+    "notes": [
+      "Sample itinerary and starting price; subject to organizer confirmation.",
+      "Travel, accessibility and weather conditions may affect the itinerary."
+    ],
+    "featured": false,
+    "rating": 4.9
+  },
+  {
+    "id": "ooty",
+    "destination": "Ooty",
+    "state": "Tamil Nadu",
+    "region": "South India",
+    "title": "The Blue Mountains",
+    "durationDays": 3,
+    "durationNights": 2,
+    "price": 6499,
+    "categories": [
+      "Mountains",
+      "Family"
+    ],
+    "highlights": [
+      "Botanical gardens",
+      "Nilgiri landscapes",
+      "Lake views"
+    ],
+    "image": "assets/destinations/ooty.webp",
+    "imageAlt": "Landscape in Ooty",
+    "gallery": [
+      "assets/destinations/ooty.webp"
+    ],
+    "summary": "Discover Ooty at your own pace, with botanical gardens, nilgiri landscapes and thoughtfully planned time to explore.",
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Day 1",
+        "description": "Arrive in the Nilgiris."
+      },
+      {
+        "day": 2,
+        "title": "Day 2",
+        "description": "Explore gardens, scenic roads and viewpoints."
+      },
+      {
+        "day": 3,
+        "title": "Day 3",
+        "description": "Enjoy a leisurely departure."
+      }
+    ],
+    "inclusions": [
+      "Illustrative accommodation plan",
+      "Trip coordination",
+      "Selected experiences as agreed with organizer"
+    ],
+    "exclusions": [
+      "Flights or rail tickets unless agreed",
+      "Personal expenses and optional activities",
+      "Permits and transfers unless confirmed"
+    ],
+    "notes": [
+      "Sample itinerary and starting price; subject to organizer confirmation.",
+      "Travel, accessibility and weather conditions may affect the itinerary."
+    ],
+    "featured": true,
+    "rating": 4.8
+  },
+  {
+    "id": "kodaikanal",
+    "destination": "Kodaikanal",
+    "state": "Tamil Nadu",
+    "region": "South India",
+    "title": "Above the Clouds",
+    "durationDays": 3,
+    "durationNights": 2,
+    "price": 6499,
+    "categories": [
+      "Mountains",
+      "Couples"
+    ],
+    "highlights": [
+      "Pine forests",
+      "Lake walks",
+      "Mist-covered ridges"
+    ],
+    "image": "assets/destinations/kodaikanal.webp",
+    "imageAlt": "Landscape in Kodaikanal",
+    "gallery": [
+      "assets/destinations/kodaikanal.webp"
+    ],
+    "summary": "Discover Kodaikanal at your own pace, with pine forests, lake walks and thoughtfully planned time to explore.",
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Day 1",
+        "description": "Arrive and explore the lakeside."
+      },
+      {
+        "day": 2,
+        "title": "Day 2",
+        "description": "Visit accessible viewpoints and forest paths."
+      },
+      {
+        "day": 3,
+        "title": "Day 3",
+        "description": "Breakfast and departure."
+      }
+    ],
+    "inclusions": [
+      "Illustrative accommodation plan",
+      "Trip coordination",
+      "Selected experiences as agreed with organizer"
+    ],
+    "exclusions": [
+      "Flights or rail tickets unless agreed",
+      "Personal expenses and optional activities",
+      "Permits and transfers unless confirmed"
+    ],
+    "notes": [
+      "Sample itinerary and starting price; subject to organizer confirmation.",
+      "Travel, accessibility and weather conditions may affect the itinerary."
+    ],
+    "featured": false,
+    "rating": 4.8
+  },
+  {
+    "id": "coorg",
+    "destination": "Coorg",
+    "state": "Karnataka",
+    "region": "South India",
+    "title": "Coffee & Clouds",
+    "durationDays": 3,
+    "durationNights": 2,
+    "price": 6999,
+    "categories": [
+      "Mountains",
+      "Family",
+      "Adventure"
+    ],
+    "highlights": [
+      "Coffee estates",
+      "Forest scenery",
+      "Local cuisine"
+    ],
+    "image": "assets/destinations/coorg.webp",
+    "imageAlt": "Landscape in Coorg",
+    "gallery": [
+      "assets/destinations/coorg.webp"
+    ],
+    "summary": "Discover Coorg at your own pace, with coffee estates, forest scenery and thoughtfully planned time to explore.",
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Day 1",
+        "description": "Check into a plantation-style stay."
+      },
+      {
+        "day": 2,
+        "title": "Day 2",
+        "description": "Discover coffee country and viewpoints."
+      },
+      {
+        "day": 3,
+        "title": "Day 3",
+        "description": "Relax and return."
+      }
+    ],
+    "inclusions": [
+      "Illustrative accommodation plan",
+      "Trip coordination",
+      "Selected experiences as agreed with organizer"
+    ],
+    "exclusions": [
+      "Flights or rail tickets unless agreed",
+      "Personal expenses and optional activities",
+      "Permits and transfers unless confirmed"
+    ],
+    "notes": [
+      "Sample itinerary and starting price; subject to organizer confirmation.",
+      "Travel, accessibility and weather conditions may affect the itinerary."
+    ],
+    "featured": false,
+    "rating": 4.9
+  },
+  {
+    "id": "hampi",
+    "destination": "Hampi",
+    "state": "Karnataka",
+    "region": "South India",
+    "title": "Echoes of an Empire",
+    "durationDays": 3,
+    "durationNights": 2,
+    "price": 6999,
+    "categories": [
+      "Culture",
+      "Adventure"
+    ],
+    "highlights": [
+      "Historic ruins",
+      "Boulder landscapes",
+      "Temple architecture"
+    ],
+    "image": "assets/destinations/hampi.webp",
+    "imageAlt": "Landscape in Hampi",
+    "gallery": [
+      "assets/destinations/hampi.webp"
+    ],
+    "summary": "Discover Hampi at your own pace, with historic ruins, boulder landscapes and thoughtfully planned time to explore.",
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Day 1",
+        "description": "Arrive and explore the riverbank."
+      },
+      {
+        "day": 2,
+        "title": "Day 2",
+        "description": "Discover the heritage precinct with local guidance."
+      },
+      {
+        "day": 3,
+        "title": "Day 3",
+        "description": "Sunrise views and departure."
+      }
+    ],
+    "inclusions": [
+      "Illustrative accommodation plan",
+      "Trip coordination",
+      "Selected experiences as agreed with organizer"
+    ],
+    "exclusions": [
+      "Flights or rail tickets unless agreed",
+      "Personal expenses and optional activities",
+      "Permits and transfers unless confirmed"
+    ],
+    "notes": [
+      "Sample itinerary and starting price; subject to organizer confirmation.",
+      "Travel, accessibility and weather conditions may affect the itinerary."
+    ],
+    "featured": false,
+    "rating": 4.8
+  },
+  {
+    "id": "goa",
+    "destination": "Goa",
+    "state": "Goa",
+    "region": "West India",
+    "title": "Coastal Escape",
+    "durationDays": 4,
+    "durationNights": 3,
+    "price": 9999,
+    "categories": [
+      "Water",
+      "Couples",
+      "Family"
+    ],
+    "highlights": [
+      "Beaches",
+      "Coastal villages",
+      "Local food"
+    ],
+    "image": "assets/destinations/goa.webp",
+    "imageAlt": "Landscape in Goa",
+    "gallery": [
+      "assets/destinations/goa.webp"
+    ],
+    "summary": "Discover Goa at your own pace, with beaches, coastal villages and thoughtfully planned time to explore.",
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Day 1",
+        "description": "Arrive and settle in."
+      },
+      {
+        "day": 2,
+        "title": "Day 2",
+        "description": "Explore the coast and local cafes."
+      },
+      {
+        "day": 3,
+        "title": "Day 3",
+        "description": "Enjoy a free day for beaches or optional activities."
+      },
+      {
+        "day": 4,
+        "title": "Day 4",
+        "description": "Breakfast and departure."
+      }
+    ],
+    "inclusions": [
+      "Illustrative accommodation plan",
+      "Trip coordination",
+      "Selected experiences as agreed with organizer"
+    ],
+    "exclusions": [
+      "Flights or rail tickets unless agreed",
+      "Personal expenses and optional activities",
+      "Permits and transfers unless confirmed"
+    ],
+    "notes": [
+      "Sample itinerary and starting price; subject to organizer confirmation.",
+      "Travel, accessibility and weather conditions may affect the itinerary."
+    ],
+    "featured": true,
+    "rating": 4.7
+  },
+  {
+    "id": "rann-of-kutch",
+    "destination": "Rann of Kutch",
+    "state": "Gujarat",
+    "region": "West India",
+    "title": "The White Horizon",
+    "durationDays": 4,
+    "durationNights": 3,
+    "price": 11999,
+    "categories": [
+      "Culture",
+      "Adventure"
+    ],
+    "highlights": [
+      "Salt desert",
+      "Craft villages",
+      "Sunset views"
+    ],
+    "image": "assets/destinations/rann-of-kutch.webp",
+    "imageAlt": "Landscape in Rann of Kutch",
+    "gallery": [
+      "assets/destinations/rann-of-kutch.webp"
+    ],
+    "summary": "Discover Rann of Kutch at your own pace, with salt desert, craft villages and thoughtfully planned time to explore.",
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Day 1",
+        "description": "Arrive near Bhuj."
+      },
+      {
+        "day": 2,
+        "title": "Day 2",
+        "description": "Visit local craft and heritage areas."
+      },
+      {
+        "day": 3,
+        "title": "Day 3",
+        "description": "Explore the salt landscape, subject to season and access."
+      },
+      {
+        "day": 4,
+        "title": "Day 4",
+        "description": "Return after breakfast."
+      }
+    ],
+    "inclusions": [
+      "Illustrative accommodation plan",
+      "Trip coordination",
+      "Selected experiences as agreed with organizer"
+    ],
+    "exclusions": [
+      "Flights or rail tickets unless agreed",
+      "Personal expenses and optional activities",
+      "Permits and transfers unless confirmed"
+    ],
+    "notes": [
+      "Sample itinerary and starting price; subject to organizer confirmation.",
+      "Travel, accessibility and weather conditions may affect the itinerary."
+    ],
+    "featured": false,
+    "rating": 4.9
+  },
+  {
+    "id": "jaipur",
+    "destination": "Jaipur",
+    "state": "Rajasthan",
+    "region": "West India",
+    "title": "Royal Rajasthan",
+    "durationDays": 4,
+    "durationNights": 3,
+    "price": 11999,
+    "categories": [
+      "Culture",
+      "Family"
+    ],
+    "highlights": [
+      "Forts",
+      "Palaces",
+      "Old city markets"
+    ],
+    "image": "assets/destinations/jaipur.webp",
+    "imageAlt": "Landscape in Jaipur",
+    "gallery": [
+      "assets/destinations/jaipur.webp"
+    ],
+    "summary": "Discover Jaipur at your own pace, with forts, palaces and thoughtfully planned time to explore.",
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Day 1",
+        "description": "Arrive in Jaipur."
+      },
+      {
+        "day": 2,
+        "title": "Day 2",
+        "description": "Discover forts and city heritage."
+      },
+      {
+        "day": 3,
+        "title": "Day 3",
+        "description": "Explore markets and architectural landmarks."
+      },
+      {
+        "day": 4,
+        "title": "Day 4",
+        "description": "Departure."
+      }
+    ],
+    "inclusions": [
+      "Illustrative accommodation plan",
+      "Trip coordination",
+      "Selected experiences as agreed with organizer"
+    ],
+    "exclusions": [
+      "Flights or rail tickets unless agreed",
+      "Personal expenses and optional activities",
+      "Permits and transfers unless confirmed"
+    ],
+    "notes": [
+      "Sample itinerary and starting price; subject to organizer confirmation.",
+      "Travel, accessibility and weather conditions may affect the itinerary."
+    ],
+    "featured": false,
+    "rating": 4.8
+  },
+  {
+    "id": "jaisalmer",
+    "destination": "Jaisalmer",
+    "state": "Rajasthan",
+    "region": "West India",
+    "title": "Sands of Time",
+    "durationDays": 4,
+    "durationNights": 3,
+    "price": 12999,
+    "categories": [
+      "Culture",
+      "Camping",
+      "Adventure"
+    ],
+    "highlights": [
+      "Desert dunes",
+      "Golden fort",
+      "Desert camp"
+    ],
+    "image": "assets/destinations/jaisalmer.webp",
+    "imageAlt": "Landscape in Jaisalmer",
+    "gallery": [
+      "assets/destinations/jaisalmer.webp"
+    ],
+    "summary": "Discover Jaisalmer at your own pace, with desert dunes, golden fort and thoughtfully planned time to explore.",
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Day 1",
+        "description": "Arrive in Jaisalmer."
+      },
+      {
+        "day": 2,
+        "title": "Day 2",
+        "description": "Explore the old city."
+      },
+      {
+        "day": 3,
+        "title": "Day 3",
+        "description": "Experience a desert sunset and camp stay."
+      },
+      {
+        "day": 4,
+        "title": "Day 4",
+        "description": "Return after breakfast."
+      }
+    ],
+    "inclusions": [
+      "Illustrative accommodation plan",
+      "Trip coordination",
+      "Selected experiences as agreed with organizer"
+    ],
+    "exclusions": [
+      "Flights or rail tickets unless agreed",
+      "Personal expenses and optional activities",
+      "Permits and transfers unless confirmed"
+    ],
+    "notes": [
+      "Sample itinerary and starting price; subject to organizer confirmation.",
+      "Travel, accessibility and weather conditions may affect the itinerary."
+    ],
+    "featured": false,
+    "rating": 4.9
+  },
+  {
+    "id": "varanasi",
+    "destination": "Varanasi",
+    "state": "Uttar Pradesh",
+    "region": "North India",
+    "title": "Beyond Time",
+    "durationDays": 3,
+    "durationNights": 2,
+    "price": 8999,
+    "categories": [
+      "Culture",
+      "Water"
+    ],
+    "highlights": [
+      "Riverfront ghats",
+      "Old city lanes",
+      "Heritage"
+    ],
+    "image": "assets/destinations/varanasi.webp",
+    "imageAlt": "Landscape in Varanasi",
+    "gallery": [
+      "assets/destinations/varanasi.webp"
+    ],
+    "summary": "Discover Varanasi at your own pace, with riverfront ghats, old city lanes and thoughtfully planned time to explore.",
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Day 1",
+        "description": "Arrive and explore the riverside."
+      },
+      {
+        "day": 2,
+        "title": "Day 2",
+        "description": "Visit the ghats and local heritage areas respectfully."
+      },
+      {
+        "day": 3,
+        "title": "Day 3",
+        "description": "Morning walk and departure."
+      }
+    ],
+    "inclusions": [
+      "Illustrative accommodation plan",
+      "Trip coordination",
+      "Selected experiences as agreed with organizer"
+    ],
+    "exclusions": [
+      "Flights or rail tickets unless agreed",
+      "Personal expenses and optional activities",
+      "Permits and transfers unless confirmed"
+    ],
+    "notes": [
+      "Sample itinerary and starting price; subject to organizer confirmation.",
+      "Travel, accessibility and weather conditions may affect the itinerary."
+    ],
+    "featured": false,
+    "rating": 4.8
+  },
+  {
+    "id": "sikkim",
+    "destination": "Sikkim",
+    "state": "Sikkim",
+    "region": "Northeast India",
+    "title": "Himalayan Serenity",
+    "durationDays": 6,
+    "durationNights": 5,
+    "price": 21999,
+    "categories": [
+      "Mountains",
+      "Culture",
+      "Family"
+    ],
+    "highlights": [
+      "Mountain panoramas",
+      "Monasteries",
+      "Scenic drives"
+    ],
+    "image": "assets/destinations/sikkim.webp",
+    "imageAlt": "Landscape in Sikkim",
+    "gallery": [
+      "assets/destinations/sikkim.webp"
+    ],
+    "summary": "Discover Sikkim at your own pace, with mountain panoramas, monasteries and thoughtfully planned time to explore.",
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Day 1",
+        "description": "Arrive at the gateway and transfer."
+      },
+      {
+        "day": 2,
+        "title": "Day 2",
+        "description": "Acclimatize and explore local sights."
+      },
+      {
+        "day": 3,
+        "title": "Day 3",
+        "description": "Visit accessible monasteries and viewpoints."
+      },
+      {
+        "day": 4,
+        "title": "Day 4",
+        "description": "Take a scenic mountain drive, subject to permits."
+      },
+      {
+        "day": 5,
+        "title": "Day 5",
+        "description": "Relax and explore local culture."
+      },
+      {
+        "day": 6,
+        "title": "Day 6",
+        "description": "Departure."
+      }
+    ],
+    "inclusions": [
+      "Illustrative accommodation plan",
+      "Trip coordination",
+      "Selected experiences as agreed with organizer"
+    ],
+    "exclusions": [
+      "Flights or rail tickets unless agreed",
+      "Personal expenses and optional activities",
+      "Permits and transfers unless confirmed"
+    ],
+    "notes": [
+      "Sample itinerary and starting price; subject to organizer confirmation.",
+      "Travel, accessibility and weather conditions may affect the itinerary.",
+      "Confirm current entry requirements, authorized transport and any required permits before booking."
+    ],
+    "featured": true,
+    "rating": 4.9
+  },
+  {
+    "id": "meghalaya",
+    "destination": "Meghalaya",
+    "state": "Meghalaya",
+    "region": "Northeast India",
+    "title": "Land of the Clouds",
+    "durationDays": 6,
+    "durationNights": 5,
+    "price": 19999,
+    "categories": [
+      "Adventure",
+      "Mountains",
+      "Water"
+    ],
+    "highlights": [
+      "Waterfalls",
+      "Living root bridges",
+      "Forest walks"
+    ],
+    "image": "assets/destinations/meghalaya.webp",
+    "imageAlt": "Landscape in Meghalaya",
+    "gallery": [
+      "assets/destinations/meghalaya.webp"
+    ],
+    "summary": "Discover Meghalaya at your own pace, with waterfalls, living root bridges and thoughtfully planned time to explore.",
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Day 1",
+        "description": "Arrive in Shillong region."
+      },
+      {
+        "day": 2,
+        "title": "Day 2",
+        "description": "Explore scenic viewpoints."
+      },
+      {
+        "day": 3,
+        "title": "Day 3",
+        "description": "Visit waterfalls, subject to conditions."
+      },
+      {
+        "day": 4,
+        "title": "Day 4",
+        "description": "Discover a guided living root bridge experience if suitable."
+      },
+      {
+        "day": 5,
+        "title": "Day 5",
+        "description": "Enjoy local villages and a relaxed evening."
+      },
+      {
+        "day": 6,
+        "title": "Day 6",
+        "description": "Departure."
+      }
+    ],
+    "inclusions": [
+      "Illustrative accommodation plan",
+      "Trip coordination",
+      "Selected experiences as agreed with organizer"
+    ],
+    "exclusions": [
+      "Flights or rail tickets unless agreed",
+      "Personal expenses and optional activities",
+      "Permits and transfers unless confirmed"
+    ],
+    "notes": [
+      "Sample itinerary and starting price; subject to organizer confirmation.",
+      "Travel, accessibility and weather conditions may affect the itinerary."
+    ],
+    "featured": false,
+    "rating": 5
+  },
+  {
+    "id": "rishikesh",
+    "destination": "Rishikesh",
+    "state": "Uttarakhand",
+    "region": "North India",
+    "title": "Into the Rapids",
+    "durationDays": 4,
+    "durationNights": 3,
+    "price": 11999,
+    "categories": [
+      "Adventure",
+      "Water",
+      "Camping"
+    ],
+    "highlights": [
+      "River views",
+      "Mountain trails",
+      "Optional rafting"
+    ],
+    "image": "assets/destinations/rishikesh.webp",
+    "imageAlt": "Landscape in Rishikesh",
+    "gallery": [
+      "assets/destinations/rishikesh.webp"
+    ],
+    "summary": "Discover Rishikesh at your own pace, with river views, mountain trails and thoughtfully planned time to explore.",
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Day 1",
+        "description": "Arrive and settle in."
+      },
+      {
+        "day": 2,
+        "title": "Day 2",
+        "description": "Explore the riverfront."
+      },
+      {
+        "day": 3,
+        "title": "Day 3",
+        "description": "Choose an optional professionally operated activity, weather permitting."
+      },
+      {
+        "day": 4,
+        "title": "Day 4",
+        "description": "Departure."
+      }
+    ],
+    "inclusions": [
+      "Illustrative accommodation plan",
+      "Trip coordination",
+      "Selected experiences as agreed with organizer"
+    ],
+    "exclusions": [
+      "Flights or rail tickets unless agreed",
+      "Personal expenses and optional activities",
+      "Permits and transfers unless confirmed"
+    ],
+    "notes": [
+      "Sample itinerary and starting price; subject to organizer confirmation.",
+      "Travel, accessibility and weather conditions may affect the itinerary."
+    ],
+    "featured": false,
+    "rating": 4.8
+  },
+  {
+    "id": "manali",
+    "destination": "Manali",
+    "state": "Himachal Pradesh",
+    "region": "North India",
+    "title": "Mountain Diaries",
+    "durationDays": 5,
+    "durationNights": 4,
+    "price": 15999,
+    "categories": [
+      "Mountains",
+      "Adventure",
+      "Couples"
+    ],
+    "highlights": [
+      "Valley views",
+      "Mountain villages",
+      "Scenic drives"
+    ],
+    "image": "assets/destinations/manali.webp",
+    "imageAlt": "Landscape in Manali",
+    "gallery": [
+      "assets/destinations/manali.webp"
+    ],
+    "summary": "Discover Manali at your own pace, with valley views, mountain villages and thoughtfully planned time to explore.",
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Day 1",
+        "description": "Arrive and rest."
+      },
+      {
+        "day": 2,
+        "title": "Day 2",
+        "description": "Explore local villages."
+      },
+      {
+        "day": 3,
+        "title": "Day 3",
+        "description": "Discover accessible valley viewpoints."
+      },
+      {
+        "day": 4,
+        "title": "Day 4",
+        "description": "Enjoy a flexible leisure day."
+      },
+      {
+        "day": 5,
+        "title": "Day 5",
+        "description": "Departure."
+      }
+    ],
+    "inclusions": [
+      "Illustrative accommodation plan",
+      "Trip coordination",
+      "Selected experiences as agreed with organizer"
+    ],
+    "exclusions": [
+      "Flights or rail tickets unless agreed",
+      "Personal expenses and optional activities",
+      "Permits and transfers unless confirmed"
+    ],
+    "notes": [
+      "Sample itinerary and starting price; subject to organizer confirmation.",
+      "Travel, accessibility and weather conditions may affect the itinerary."
+    ],
+    "featured": false,
+    "rating": 4.9
+  },
+  {
+    "id": "spiti-valley",
+    "destination": "Spiti Valley",
+    "state": "Himachal Pradesh",
+    "region": "North India",
+    "title": "The Lost Himalayan Road",
+    "durationDays": 8,
+    "durationNights": 7,
+    "price": 28999,
+    "categories": [
+      "Mountains",
+      "Adventure"
+    ],
+    "highlights": [
+      "High desert",
+      "Monasteries",
+      "Road journeys"
+    ],
+    "image": "assets/destinations/spiti-valley.webp",
+    "imageAlt": "Landscape in Spiti Valley",
+    "gallery": [
+      "assets/destinations/spiti-valley.webp"
+    ],
+    "summary": "Discover Spiti Valley at your own pace, with high desert, monasteries and thoughtfully planned time to explore.",
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Day 1",
+        "description": "Arrive at the gateway."
+      },
+      {
+        "day": 2,
+        "title": "Day 2",
+        "description": "Begin a gradual mountain transfer."
+      },
+      {
+        "day": 3,
+        "title": "Day 3",
+        "description": "Rest and acclimatize."
+      },
+      {
+        "day": 4,
+        "title": "Day 4",
+        "description": "Explore accessible villages."
+      },
+      {
+        "day": 5,
+        "title": "Day 5",
+        "description": "Visit a monastery and valley viewpoints."
+      },
+      {
+        "day": 6,
+        "title": "Day 6",
+        "description": "Flexible day for conditions and access."
+      },
+      {
+        "day": 7,
+        "title": "Day 7",
+        "description": "Begin the return transfer."
+      },
+      {
+        "day": 8,
+        "title": "Day 8",
+        "description": "Departure."
+      }
+    ],
+    "inclusions": [
+      "Illustrative accommodation plan",
+      "Trip coordination",
+      "Selected experiences as agreed with organizer"
+    ],
+    "exclusions": [
+      "Flights or rail tickets unless agreed",
+      "Personal expenses and optional activities",
+      "Permits and transfers unless confirmed"
+    ],
+    "notes": [
+      "Sample itinerary and starting price; subject to organizer confirmation.",
+      "Travel, accessibility and weather conditions may affect the itinerary.",
+      "Confirm current entry requirements, authorized transport and any required permits before booking."
+    ],
+    "featured": false,
+    "rating": 5
+  },
+  {
+    "id": "ladakh",
+    "destination": "Ladakh",
+    "state": "Ladakh",
+    "region": "North India",
+    "title": "Beyond the Himalayas",
+    "durationDays": 7,
+    "durationNights": 6,
+    "price": 29999,
+    "categories": [
+      "Mountains",
+      "Adventure",
+      "Culture"
+    ],
+    "highlights": [
+      "High-altitude landscapes",
+      "Monasteries",
+      "Mountain lakes"
+    ],
+    "image": "assets/destinations/ladakh.webp",
+    "imageAlt": "Landscape in Ladakh",
+    "gallery": [
+      "assets/destinations/ladakh.webp"
+    ],
+    "summary": "Discover Ladakh at your own pace, with high-altitude landscapes, monasteries and thoughtfully planned time to explore.",
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Day 1",
+        "description": "Arrive in Leh and rest."
+      },
+      {
+        "day": 2,
+        "title": "Day 2",
+        "description": "Continue acclimatization."
+      },
+      {
+        "day": 3,
+        "title": "Day 3",
+        "description": "Explore local cultural sights."
+      },
+      {
+        "day": 4,
+        "title": "Day 4",
+        "description": "Scenic drive subject to conditions and permits."
+      },
+      {
+        "day": 5,
+        "title": "Day 5",
+        "description": "Discover accessible lake or valley viewpoints."
+      },
+      {
+        "day": 6,
+        "title": "Day 6",
+        "description": "Return to Leh and rest."
+      },
+      {
+        "day": 7,
+        "title": "Day 7",
+        "description": "Departure."
+      }
+    ],
+    "inclusions": [
+      "Illustrative accommodation plan",
+      "Trip coordination",
+      "Selected experiences as agreed with organizer"
+    ],
+    "exclusions": [
+      "Flights or rail tickets unless agreed",
+      "Personal expenses and optional activities",
+      "Permits and transfers unless confirmed"
+    ],
+    "notes": [
+      "Sample itinerary and starting price; subject to organizer confirmation.",
+      "Travel, accessibility and weather conditions may affect the itinerary.",
+      "Confirm current entry requirements, authorized transport and any required permits before booking."
+    ],
+    "featured": true,
+    "rating": 5
+  },
+  {
+    "id": "kashmir",
+    "destination": "Kashmir",
+    "state": "Jammu & Kashmir",
+    "region": "North India",
+    "title": "The Valley of Dreams",
+    "durationDays": 6,
+    "durationNights": 5,
+    "price": 22999,
+    "categories": [
+      "Mountains",
+      "Couples",
+      "Family"
+    ],
+    "highlights": [
+      "Lakes",
+      "Mountain valleys",
+      "Gardens"
+    ],
+    "image": "assets/destinations/kashmir.webp",
+    "imageAlt": "Landscape in Kashmir",
+    "gallery": [
+      "assets/destinations/kashmir.webp"
+    ],
+    "summary": "Discover Kashmir at your own pace, with lakes, mountain valleys and thoughtfully planned time to explore.",
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Day 1",
+        "description": "Arrive in Srinagar."
+      },
+      {
+        "day": 2,
+        "title": "Day 2",
+        "description": "Explore gardens and lakeside scenery."
+      },
+      {
+        "day": 3,
+        "title": "Day 3",
+        "description": "Visit an accessible valley destination."
+      },
+      {
+        "day": 4,
+        "title": "Day 4",
+        "description": "Enjoy mountain views, subject to conditions."
+      },
+      {
+        "day": 5,
+        "title": "Day 5",
+        "description": "Relax or choose optional local experiences."
+      },
+      {
+        "day": 6,
+        "title": "Day 6",
+        "description": "Departure."
+      }
+    ],
+    "inclusions": [
+      "Illustrative accommodation plan",
+      "Trip coordination",
+      "Selected experiences as agreed with organizer"
+    ],
+    "exclusions": [
+      "Flights or rail tickets unless agreed",
+      "Personal expenses and optional activities",
+      "Permits and transfers unless confirmed"
+    ],
+    "notes": [
+      "Sample itinerary and starting price; subject to organizer confirmation.",
+      "Travel, accessibility and weather conditions may affect the itinerary."
+    ],
+    "featured": true,
+    "rating": 4.9
+  },
+  {
+    "id": "lakshadweep",
+    "destination": "Lakshadweep",
+    "state": "Lakshadweep",
+    "region": "Islands",
+    "title": "The Island Escape",
+    "durationDays": 5,
+    "durationNights": 4,
+    "price": 24999,
+    "categories": [
+      "Water",
+      "Couples",
+      "Adventure"
+    ],
+    "highlights": [
+      "Turquoise lagoons",
+      "Island life",
+      "Optional water activities"
+    ],
+    "image": "assets/destinations/lakshadweep.webp",
+    "imageAlt": "Landscape in Lakshadweep",
+    "gallery": [
+      "assets/destinations/lakshadweep.webp"
+    ],
+    "summary": "Discover Lakshadweep at your own pace, with turquoise lagoons, island life and thoughtfully planned time to explore.",
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Day 1",
+        "description": "Arrive via an authorized transfer."
+      },
+      {
+        "day": 2,
+        "title": "Day 2",
+        "description": "Relax on the island."
+      },
+      {
+        "day": 3,
+        "title": "Day 3",
+        "description": "Choose permitted water activities."
+      },
+      {
+        "day": 4,
+        "title": "Day 4",
+        "description": "Enjoy a flexible island day."
+      },
+      {
+        "day": 5,
+        "title": "Day 5",
+        "description": "Departure subject to transport schedule."
+      }
+    ],
+    "inclusions": [
+      "Illustrative accommodation plan",
+      "Trip coordination",
+      "Selected experiences as agreed with organizer"
+    ],
+    "exclusions": [
+      "Flights or rail tickets unless agreed",
+      "Personal expenses and optional activities",
+      "Permits and transfers unless confirmed"
+    ],
+    "notes": [
+      "Sample itinerary and starting price; subject to organizer confirmation.",
+      "Travel, accessibility and weather conditions may affect the itinerary.",
+      "Confirm current entry requirements, authorized transport and any required permits before booking."
+    ],
+    "featured": false,
+    "rating": 4.9
+  },
+  {
+    "id": "andaman",
+    "destination": "Andaman",
+    "state": "Andaman & Nicobar Islands",
+    "region": "Islands",
+    "title": "Beyond the Blue",
+    "durationDays": 6,
+    "durationNights": 5,
+    "price": 26999,
+    "categories": [
+      "Water",
+      "Family",
+      "Couples"
+    ],
+    "highlights": [
+      "Beaches",
+      "Island scenery",
+      "Optional snorkeling"
+    ],
+    "image": "assets/destinations/andaman.webp",
+    "imageAlt": "Landscape in Andaman",
+    "gallery": [
+      "assets/destinations/andaman.webp"
+    ],
+    "summary": "Discover Andaman at your own pace, with beaches, island scenery and thoughtfully planned time to explore.",
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Day 1",
+        "description": "Arrive in Port Blair."
+      },
+      {
+        "day": 2,
+        "title": "Day 2",
+        "description": "Explore accessible local attractions."
+      },
+      {
+        "day": 3,
+        "title": "Day 3",
+        "description": "Transfer to an eligible island, subject to ferry schedule."
+      },
+      {
+        "day": 4,
+        "title": "Day 4",
+        "description": "Enjoy the beaches and optional guided activities."
+      },
+      {
+        "day": 5,
+        "title": "Day 5",
+        "description": "Return to the gateway."
+      },
+      {
+        "day": 6,
+        "title": "Day 6",
+        "description": "Departure."
+      }
+    ],
+    "inclusions": [
+      "Illustrative accommodation plan",
+      "Trip coordination",
+      "Selected experiences as agreed with organizer"
+    ],
+    "exclusions": [
+      "Flights or rail tickets unless agreed",
+      "Personal expenses and optional activities",
+      "Permits and transfers unless confirmed"
+    ],
+    "notes": [
+      "Sample itinerary and starting price; subject to organizer confirmation.",
+      "Travel, accessibility and weather conditions may affect the itinerary.",
+      "Confirm current entry requirements, authorized transport and any required permits before booking."
+    ],
+    "featured": false,
+    "rating": 4.9
+  }
+]

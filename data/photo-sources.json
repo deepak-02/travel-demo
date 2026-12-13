@@ -1,0 +1,184 @@
+[
+  {
+    "path": "assets/hero/aurora-cabin.webp",
+    "files": [
+      "Aurora Borealis over Kirkenes, Norway.jpg"
+    ],
+    "description": "Northern lights over a cottage in Norway; conceptual brand image"
+  },
+  {
+    "path": "assets/destinations/vattavada.webp",
+    "files": [
+      "Morning of vattavada.jpg",
+      "Koviloor-Village of temples-WUS07322.jpg",
+      "Vattavada.jpg"
+    ],
+    "description": "vattavada"
+  },
+  {
+    "path": "assets/destinations/munnar.webp",
+    "files": [
+      "Munnar Tea Plantations-WUS07364.jpg",
+      "The tea valleys of Munnar, Kerala CSC 0363.jpg"
+    ],
+    "description": "munnar"
+  },
+  {
+    "path": "assets/destinations/wayanad.webp",
+    "files": [
+      "Wayanad hills.jpg",
+      "Wayanad Hills.JPG"
+    ],
+    "description": "wayanad"
+  },
+  {
+    "path": "assets/destinations/alappuzha.webp",
+    "files": [
+      "House Boat, Alappuzha, Kerala.jpg",
+      "Houseboats in Alleppey Backwaters.jpg"
+    ],
+    "description": "alappuzha"
+  },
+  {
+    "path": "assets/destinations/ooty.webp",
+    "files": [
+      "Ooty Hills.jpg",
+      "Ooty Tea Gardens.jpg"
+    ],
+    "description": "ooty"
+  },
+  {
+    "path": "assets/destinations/kodaikanal.webp",
+    "files": [
+      "Kodaikanal hills.jpg"
+    ],
+    "description": "kodaikanal"
+  },
+  {
+    "path": "assets/destinations/coorg.webp",
+    "files": [
+      "Coorg landscape.jpg"
+    ],
+    "description": "coorg"
+  },
+  {
+    "path": "assets/destinations/hampi.webp",
+    "files": [
+      "Hemakuta Hill Temples-Hampi.jpg",
+      "Hampi, India, Hampi landscape.jpg"
+    ],
+    "description": "hampi"
+  },
+  {
+    "path": "assets/destinations/goa.webp",
+    "files": [
+      "Goa beach view.jpg",
+      "Goa beautiful beach.JPG"
+    ],
+    "description": "goa"
+  },
+  {
+    "path": "assets/destinations/rann-of-kutch.webp",
+    "files": [
+      "The rann of kutch.jpg",
+      "Great Rann of Kutch.jpg"
+    ],
+    "description": "rann of kutch"
+  },
+  {
+    "path": "assets/destinations/jaipur.webp",
+    "files": [
+      "Amber Fort front view, Jaipur.jpg"
+    ],
+    "description": "jaipur"
+  },
+  {
+    "path": "assets/destinations/jaisalmer.webp",
+    "files": [
+      "Jaisalmer Sam Sand Dunes.jpg",
+      "Sand Dunes l Jaisalmer.jpg"
+    ],
+    "description": "jaisalmer"
+  },
+  {
+    "path": "assets/destinations/varanasi.webp",
+    "files": [
+      "View of the ghats at Varanasi.jpg"
+    ],
+    "description": "varanasi"
+  },
+  {
+    "path": "assets/destinations/sikkim.webp",
+    "files": [
+      "Mt. Khangchengyao as seen just after Thangu valley, North Sikkim 05.jpg",
+      "Mt. Khangchengyao as seen on the way to Yumsedong, North Sikkim, India 09.jpg",
+      "Mountains in Sikkim.jpg"
+    ],
+    "description": "sikkim"
+  },
+  {
+    "path": "assets/destinations/meghalaya.webp",
+    "files": [
+      "Nohkalikai Waterfalls.jpg",
+      "Nohkalikai Falls in Meghalaya 01.jpg"
+    ],
+    "description": "meghalaya"
+  },
+  {
+    "path": "assets/destinations/rishikesh.webp",
+    "files": [
+      "Ganges above Rishikesh.jpg",
+      "Scenic View of Rishikesh with Ganga River and Hills in Background.jpg"
+    ],
+    "description": "rishikesh"
+  },
+  {
+    "path": "assets/destinations/manali.webp",
+    "files": [
+      "Manali landscape.jpg"
+    ],
+    "description": "manali"
+  },
+  {
+    "path": "assets/destinations/spiti-valley.webp",
+    "files": [
+      "Spiti River Right Bank Vista Himachal Jun18 D72 7645.jpg",
+      "NH505 Spiti Kaza Losar Jun18 D72 7800.jpg",
+      "Spiti Valley Landscape.jpg"
+    ],
+    "description": "spiti valley"
+  },
+  {
+    "path": "assets/destinations/ladakh.webp",
+    "files": [
+      "Pangong lake in Ladakh.jpg",
+      "Lake Pangong (Pangong Tso) in Ladakh.jpg"
+    ],
+    "description": "ladakh"
+  },
+  {
+    "path": "assets/destinations/kashmir.webp",
+    "files": [
+      "Dal Lake in Srinagar, Jammu and Kashmir, India.jpg",
+      "View of Dal lake Srinagar.jpg"
+    ],
+    "description": "kashmir"
+  },
+  {
+    "path": "assets/destinations/lakshadweep.webp",
+    "files": [
+      "Blue-Lagoons-In-Kalpeni-Lakshadweep.JPG",
+      "Tip Beach Kalpeni.jpg",
+      "LakshadweepIsland.jpg"
+    ],
+    "description": "lakshadweep"
+  },
+  {
+    "path": "assets/destinations/andaman.webp",
+    "files": [
+      "Radhanagar Beach (Swaraj Dweep), Andaman and Nicobar Island.jpg",
+      "Radhanagar Beach Havelock Andaman.jpg"
+    ],
+    "description": "andaman"
+  }
+]
