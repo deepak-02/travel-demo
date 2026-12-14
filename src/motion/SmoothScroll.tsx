@@ -1,9 +1,9 @@
-import { useEffect } from 'react';
+import { useEffect, type RefObject } from 'react';
 import Lenis from 'lenis';
 import { gsap, ScrollTrigger, useReducedMotion } from './runtime';
 import 'lenis/dist/lenis.css';
 
-export function SmoothScroll() {
+export function SmoothScroll({ scroll }: { scroll: RefObject<Lenis | null> }) {
   const reduced = useReducedMotion();
 
   useEffect(() => {
@@ -14,6 +14,7 @@ export function SmoothScroll() {
       smoothWheel: true,
       syncTouch: false,
     });
+    scroll.current = lenis;
     const update = () => ScrollTrigger.update();
     const tick = (seconds: number) => lenis.raf(seconds * 1000);
     lenis.on('scroll', update);
@@ -21,9 +22,10 @@ export function SmoothScroll() {
     return () => {
       gsap.ticker.remove(tick);
       lenis.off('scroll', update);
+      scroll.current = null;
       lenis.destroy();
     };
-  }, [reduced]);
+  }, [reduced, scroll]);
 
   return null;
 }

@@ -1,5 +1,91 @@
 [
   {
+    "id": "munnar",
+    "destination": "Munnar",
+    "state": "Kerala",
+    "region": "South India",
+    "title": "Munnar tea trails",
+    "durationDays": 3,
+    "durationNights": 2,
+    "price": 5499,
+    "categories": [
+      "Mountains",
+      "Couples",
+      "Family",
+      "Camping",
+      "Trekking",
+      "Resorts",
+      "Nightlife"
+    ],
+    "highlights": [
+      "Tea estate trek",
+      "Sightseeing",
+      "Campfire",
+      "DJ night on select weekends"
+    ],
+    "image": "assets/destinations/munnar.webp",
+    "imageAlt": "Landscape in Munnar",
+    "gallery": [
+      "assets/stories/tealodge.webp",
+      "assets/destinations/munnar.webp",
+      "assets/destinations/vattavada.webp"
+    ],
+    "summary": "Wake up above the tea gardens. Choose a tent, a hillside cottage or a weekend with a DJ and a campfire.",
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Check in above the valley",
+        "description": "Meet your host for tea and a sunset walk. Join the evening campfire when conditions allow."
+      },
+      {
+        "day": 2,
+        "title": "Tea trails and viewpoints",
+        "description": "Trek a guided estate trail and stop at the Tea Museum and local viewpoints. DJ weekend groups return for dinner and music."
+      },
+      {
+        "day": 3,
+        "title": "A slow breakfast",
+        "description": "Have breakfast overlooking the hills before checking out."
+      }
+    ],
+    "inclusions": [
+      "Two nights in your chosen stay",
+      "Breakfast and evening tea",
+      "Guided trek and local sightseeing"
+    ],
+    "exclusions": [
+      "Travel to the meeting point",
+      "Meals and activities outside your chosen plan",
+      "Personal expenses"
+    ],
+    "notes": [
+      "Sample itinerary and starting price; subject to organizer confirmation.",
+      "Travel, accessibility and weather conditions may affect the itinerary."
+    ],
+    "featured": true,
+    "rating": 4.9,
+    "variants": [
+      {
+        "label": "Tea garden camp",
+        "price": 5499,
+        "unit": "/ person",
+        "details": "Two nights in a furnished tent, with a guided trek and a campfire when permitted."
+      },
+      {
+        "label": "Hillside cottage",
+        "price": 6999,
+        "unit": "/ person",
+        "details": "A private balcony over the tea gardens and a guided sightseeing drive."
+      },
+      {
+        "label": "DJ weekend",
+        "price": 7999,
+        "unit": "/ person",
+        "details": "A hillside room, barbecue dinner and a private indoor DJ set for your group."
+      }
+    ]
+  },
+  {
     "id": "vattavada",
     "destination": "Vattavada",
     "state": "Kerala",
@@ -11,40 +97,45 @@
     "categories": [
       "Mountains",
       "Camping",
-      "Couples"
+      "Couples",
+      "Trekking",
+      "Cabins"
     ],
     "highlights": [
-      "Tea country",
-      "Village walks",
+      "Valley campsites",
+      "A-frame cabins",
+      "Farm walks",
       "Campfire"
     ],
     "image": "assets/destinations/vattavada.webp",
     "imageAlt": "Landscape in Vattavada",
     "gallery": [
+      "assets/hero/camp.webp",
       "assets/destinations/vattavada.webp"
     ],
-    "summary": "Discover Vattavada at your own pace, with tea country, village walks and thoughtfully planned time to explore.",
+    "summary": "Pick a tent or an A-frame cabin overlooking the farms. Share a hot dinner and walk the village trails after breakfast.",
     "itinerary": [
       {
         "day": 1,
-        "title": "Day 1",
-        "description": "Arrive and settle into your hillside stay. Explore the village lanes."
+        "title": "Arrive at camp",
+        "description": "Settle into a tent or cabin and walk the village lanes before dinner around the fire."
       },
       {
         "day": 2,
-        "title": "Day 2",
-        "description": "Watch the morning mist, enjoy breakfast and return."
+        "title": "Among the farms",
+        "description": "Wake to hot tea and breakfast. Follow your guide past the vegetable terraces and return for checkout."
       }
     ],
     "inclusions": [
-      "Illustrative accommodation plan",
-      "Trip coordination",
-      "Selected experiences as agreed with organizer"
+      "One night with bedding",
+      "Tea, dinner and breakfast",
+      "Guided village walk",
+      "Campfire when permitted"
     ],
     "exclusions": [
-      "Flights or rail tickets unless agreed",
-      "Personal expenses and optional activities",
-      "Permits and transfers unless confirmed"
+      "Travel to the meeting point",
+      "Meals and activities outside your chosen plan",
+      "Personal expenses"
     ],
     "notes": [
       "Sample itinerary and starting price; subject to organizer confirmation.",
@@ -54,76 +145,167 @@
     "featured": false,
     "variants": [
       {
-        "label": "Group package",
+        "label": "Group tent",
         "price": 1500,
-        "unit": "/ person"
+        "unit": "/ person",
+        "details": "A shared tent with bedding and a view across the farms."
       },
       {
-        "label": "Couple package",
+        "label": "Couple tent",
         "price": 4000,
-        "unit": "/ couple"
+        "unit": "/ couple",
+        "details": "A private tent for two with evening tea and dinner."
+      },
+      {
+        "label": "A-frame cabin",
+        "price": 2899,
+        "unit": "/ person",
+        "details": "A timber cabin with a private deck above the vegetable terraces."
       }
     ],
     "rating": 4.9
   },
   {
-    "id": "munnar",
-    "destination": "Munnar",
+    "id": "suryanelli",
+    "destination": "Suryanelli",
     "state": "Kerala",
     "region": "South India",
-    "title": "Hills of Tranquility",
-    "durationDays": 3,
-    "durationNights": 2,
-    "price": 5499,
+    "title": "Camp under the stars",
+    "durationDays": 2,
+    "durationNights": 1,
+    "price": 1999,
     "categories": [
+      "Camping",
       "Mountains",
-      "Couples",
-      "Family"
+      "Adventure",
+      "Trekking",
+      "Cabins"
     ],
-    "highlights": [
-      "Tea gardens",
-      "Mountain viewpoints",
-      "Waterfalls"
-    ],
-    "image": "assets/destinations/munnar.webp",
-    "imageAlt": "Landscape in Munnar",
+    "image": "assets/stories/campfire.webp",
+    "imageAlt": "Five guests sharing tea around a campfire overlooking the valley",
     "gallery": [
-      "assets/destinations/munnar.webp"
+      "assets/stories/campfire.webp",
+      "assets/stories/ridge.webp"
     ],
-    "summary": "Discover Munnar at your own pace, with tea gardens, mountain viewpoints and thoughtfully planned time to explore.",
-    "itinerary": [
+    "featured": true,
+    "notes": [
+      "We confirm the meeting point, weather and access before departure. Campfires run only when permitted."
+    ],
+    "rating": 4.8,
+    "summary": "Pitch up on a hillside above the tea estates for a sunset walk, dinner and an evening by the fire.",
+    "highlights": [
+      "Valley tents",
+      "Sunset trek",
+      "Campfire",
+      "Stargazing"
+    ],
+    "variants": [
       {
-        "day": 1,
-        "title": "Day 1",
-        "description": "Arrive in Munnar and explore tea country."
+        "label": "Valley camp",
+        "price": 1999,
+        "unit": "/ person",
+        "details": "A shared tent on a grassy terrace and hot tea by the fire."
       },
       {
-        "day": 2,
-        "title": "Day 2",
-        "description": "Visit scenic viewpoints and a waterfall, subject to access."
-      },
-      {
-        "day": 3,
-        "title": "Day 3",
-        "description": "Enjoy a relaxed breakfast before departure."
+        "label": "Private cabin",
+        "price": 3199,
+        "unit": "/ person",
+        "details": "A cabin for two with a valley view and barbecue dinner."
       }
     ],
     "inclusions": [
-      "Illustrative accommodation plan",
-      "Trip coordination",
-      "Selected experiences as agreed with organizer"
+      "One night at camp",
+      "Dinner, evening tea and breakfast",
+      "Guided sunset walk"
     ],
     "exclusions": [
-      "Flights or rail tickets unless agreed",
-      "Personal expenses and optional activities",
-      "Permits and transfers unless confirmed"
+      "Travel to the meeting point",
+      "Meals and activities outside your chosen plan",
+      "Personal expenses"
     ],
-    "notes": [
-      "Sample itinerary and starting price; subject to organizer confirmation.",
-      "Travel, accessibility and weather conditions may affect the itinerary."
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Tea and trail time",
+        "description": "Check in at Suryanelli, then walk with your host to a sunset viewpoint. Join the campfire after dinner."
+      },
+      {
+        "day": 2,
+        "title": "Breakfast outdoors",
+        "description": "Look out over the valley from camp, then take a short plantation walk before checkout."
+      }
+    ]
+  },
+  {
+    "id": "kolukkumalai",
+    "destination": "Kolukkumalai",
+    "state": "Tamil Nadu",
+    "region": "South India",
+    "title": "First light on the ridge",
+    "durationDays": 2,
+    "durationNights": 1,
+    "price": 2699,
+    "categories": [
+      "Camping",
+      "Mountains",
+      "Adventure",
+      "Trekking",
+      "Jeep safari"
+    ],
+    "image": "assets/stories/ridge.webp",
+    "imageAlt": "Three friends above the clouds at a tea estate viewpoint",
+    "gallery": [
+      "assets/stories/ridge.webp",
+      "assets/stories/campfire.webp"
     ],
     "featured": true,
-    "rating": 4.9
+    "notes": [
+      "We confirm the meeting point, weather and access before departure. Campfires run only when permitted."
+    ],
+    "rating": 4.8,
+    "summary": "Stay in Suryanelli and ride up through the tea estates before dawn for a sunrise walk above the clouds.",
+    "highlights": [
+      "Sunrise jeep safari",
+      "Tea estate walk",
+      "Viewpoint",
+      "Base camp"
+    ],
+    "variants": [
+      {
+        "label": "Shared sunrise jeep",
+        "price": 2699,
+        "unit": "/ person",
+        "details": "A tent at base camp and a seat in a shared jeep."
+      },
+      {
+        "label": "Private ridge trip",
+        "price": 3899,
+        "unit": "/ person",
+        "details": "A private tent, a jeep for your group and a longer guided walk."
+      }
+    ],
+    "inclusions": [
+      "One night in Suryanelli",
+      "Return jeep ride",
+      "Local guide and breakfast"
+    ],
+    "exclusions": [
+      "Travel to the meeting point",
+      "Meals and activities outside your chosen plan",
+      "Personal expenses"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Meet at base camp",
+        "description": "Meet the jeep team at Suryanelli, settle into camp and confirm your departure time."
+      },
+      {
+        "day": 2,
+        "title": "First light at Kolukkumalai",
+        "description": "Travel by jeep before dawn. Walk to the viewpoint with a guide, then head back down for breakfast."
+      }
+    ]
   },
   {
     "id": "wayanad",
@@ -137,52 +319,77 @@
     "categories": [
       "Mountains",
       "Adventure",
-      "Camping"
+      "Camping",
+      "Resorts",
+      "Pool",
+      "Trekking"
     ],
     "highlights": [
-      "Forest trails",
-      "Waterfalls",
-      "Local heritage"
+      "Coffee walk",
+      "Infinity pool",
+      "Private waterfall access",
+      "Forest camp"
     ],
     "image": "assets/destinations/wayanad.webp",
     "imageAlt": "Landscape in Wayanad",
     "gallery": [
+      "assets/stories/forestpool.webp",
       "assets/destinations/wayanad.webp"
     ],
-    "summary": "Discover Wayanad at your own pace, with forest trails, waterfalls and thoughtfully planned time to explore.",
+    "summary": "Follow a coffee trail to a forest retreat. Choose a hillside camp, a pool resort or a villa with a private waterfall trail.",
     "itinerary": [
       {
         "day": 1,
-        "title": "Day 1",
-        "description": "Settle into a forest-edge stay."
+        "title": "Among the coffee trees",
+        "description": "Meet your host and take a short walk among pepper vines and coffee plants."
       },
       {
         "day": 2,
-        "title": "Day 2",
-        "description": "Explore accessible trails and local viewpoints."
+        "title": "Forest day",
+        "description": "Join a guided nature walk. Spend the afternoon at camp or at the pool. Villa guests can take the private waterfall trail when open."
       },
       {
         "day": 3,
-        "title": "Day 3",
-        "description": "Spend a slow morning in the hills before returning."
+        "title": "A final brew",
+        "description": "Try locally grown coffee with breakfast before departure."
       }
     ],
     "inclusions": [
-      "Illustrative accommodation plan",
-      "Trip coordination",
-      "Selected experiences as agreed with organizer"
+      "Two nights on the estate",
+      "Daily breakfast",
+      "Coffee garden walk and local guide"
     ],
     "exclusions": [
-      "Flights or rail tickets unless agreed",
-      "Personal expenses and optional activities",
-      "Permits and transfers unless confirmed"
+      "Travel to the meeting point",
+      "Meals and activities outside your chosen plan",
+      "Personal expenses"
     ],
     "notes": [
       "Sample itinerary and starting price; subject to organizer confirmation.",
       "Travel, accessibility and weather conditions may affect the itinerary."
     ],
     "featured": false,
-    "rating": 4.8
+    "rating": 4.8,
+    "variants": [
+      {
+        "label": "Coffee estate camp",
+        "price": 5999,
+        "unit": "/ person",
+        "details": "Two nights in a tent beside the coffee gardens."
+      },
+      {
+        "label": "Pool resort",
+        "price": 7499,
+        "unit": "/ person",
+        "details": "A cottage with access to the forest-facing infinity pool."
+      },
+      {
+        "label": "Waterfall villa",
+        "price": 9499,
+        "unit": "/ person",
+        "details": "A private villa, resort pool and a guided walk to a residents-only waterfall, subject to weather."
+      }
+    ]
   },
   {
     "id": "alappuzha",
@@ -196,47 +403,65 @@
     "categories": [
       "Water",
       "Couples",
-      "Family"
+      "Family",
+      "Boating"
     ],
     "highlights": [
-      "Backwater cruise",
-      "Village scenery",
-      "Kerala cuisine"
+      "Shikara ride",
+      "Houseboat stay",
+      "Kerala lunch",
+      "Village canals"
     ],
     "image": "assets/destinations/alappuzha.webp",
     "imageAlt": "Landscape in Alappuzha",
     "gallery": [
-      "assets/destinations/alappuzha.webp"
+      "assets/stories/boating.webp",
+      "assets/destinations/alappuzha.webp",
+      "assets/hero/alappuzha.webp"
     ],
-    "summary": "Discover Alappuzha at your own pace, with backwater cruise, village scenery and thoughtfully planned time to explore.",
+    "summary": "Choose a lakeside room with a shikara ride or spend the night on a private houseboat with a Kerala lunch.",
     "itinerary": [
       {
         "day": 1,
-        "title": "Day 1",
-        "description": "Arrive and enjoy a backwater experience."
+        "title": "Along the canals",
+        "description": "Meet your crew and set out past coconut groves and paddy fields. Enjoy lunch and check into your cottage or houseboat."
       },
       {
         "day": 2,
-        "title": "Day 2",
-        "description": "Explore the waterside at sunrise and depart."
+        "title": "Lakeside breakfast",
+        "description": "Spend the morning on the waterfront and meet your driver at the jetty."
       }
     ],
     "inclusions": [
-      "Illustrative accommodation plan",
-      "Trip coordination",
-      "Selected experiences as agreed with organizer"
+      "One night by the water",
+      "Crewed boat trip",
+      "Lunch and breakfast"
     ],
     "exclusions": [
-      "Flights or rail tickets unless agreed",
-      "Personal expenses and optional activities",
-      "Permits and transfers unless confirmed"
+      "Travel to the meeting point",
+      "Meals and activities outside your chosen plan",
+      "Personal expenses"
     ],
     "notes": [
       "Sample itinerary and starting price; subject to organizer confirmation.",
       "Travel, accessibility and weather conditions may affect the itinerary."
     ],
     "featured": false,
-    "rating": 4.9
+    "rating": 4.9,
+    "variants": [
+      {
+        "label": "Shikara & lakeside stay",
+        "price": 4499,
+        "unit": "/ person",
+        "details": "A two-hour covered boat ride and one night in a waterside cottage."
+      },
+      {
+        "label": "Private houseboat",
+        "price": 7299,
+        "unit": "/ person",
+        "details": "A private houseboat with crew, lunch, dinner and breakfast, moored overnight."
+      }
+    ]
   },
   {
     "id": "ooty",
@@ -249,7 +474,8 @@
     "price": 6499,
     "categories": [
       "Mountains",
-      "Family"
+      "Family",
+      "Resorts"
     ],
     "highlights": [
       "Botanical gardens",
@@ -261,7 +487,7 @@
     "gallery": [
       "assets/destinations/ooty.webp"
     ],
-    "summary": "Discover Ooty at your own pace, with botanical gardens, nilgiri landscapes and thoughtfully planned time to explore.",
+    "summary": "Follow the Nilgiri tea roads to a hill bungalow or stay within walking distance of the gardens.",
     "itinerary": [
       {
         "day": 1,
@@ -280,9 +506,9 @@
       }
     ],
     "inclusions": [
-      "Illustrative accommodation plan",
-      "Trip coordination",
-      "Selected experiences as agreed with organizer"
+      "2 nights in your chosen accommodation",
+      "Daily breakfast",
+      "Garden walk"
     ],
     "exclusions": [
       "Flights or rail tickets unless agreed",
@@ -294,7 +520,21 @@
       "Travel, accessibility and weather conditions may affect the itinerary."
     ],
     "featured": true,
-    "rating": 4.8
+    "rating": 4.8,
+    "variants": [
+      {
+        "label": "Garden stay",
+        "price": 6499,
+        "unit": "/ person",
+        "details": "A town guesthouse with a guided botanical garden visit."
+      },
+      {
+        "label": "Estate bungalow",
+        "price": 8799,
+        "unit": "/ person",
+        "details": "A veranda overlooking the tea slopes and a private viewpoint drive."
+      }
+    ]
   },
   {
     "id": "kodaikanal",
@@ -307,7 +547,8 @@
     "price": 6499,
     "categories": [
       "Mountains",
-      "Couples"
+      "Couples",
+      "Cabins"
     ],
     "highlights": [
       "Pine forests",
@@ -319,7 +560,7 @@
     "gallery": [
       "assets/destinations/kodaikanal.webp"
     ],
-    "summary": "Discover Kodaikanal at your own pace, with pine forests, lake walks and thoughtfully planned time to explore.",
+    "summary": "Spend two evenings among the pines, with a lakeside walk and a choice of cottage or timber cabin.",
     "itinerary": [
       {
         "day": 1,
@@ -338,9 +579,9 @@
       }
     ],
     "inclusions": [
-      "Illustrative accommodation plan",
-      "Trip coordination",
-      "Selected experiences as agreed with organizer"
+      "2 nights in your chosen accommodation",
+      "Daily breakfast",
+      "Lake walk"
     ],
     "exclusions": [
       "Flights or rail tickets unless agreed",
@@ -352,7 +593,21 @@
       "Travel, accessibility and weather conditions may affect the itinerary."
     ],
     "featured": false,
-    "rating": 4.8
+    "rating": 4.8,
+    "variants": [
+      {
+        "label": "Lake cottage",
+        "price": 6499,
+        "unit": "/ person",
+        "details": "Cottage rooms near the lake and a guided lakeside walk."
+      },
+      {
+        "label": "Pine cabin",
+        "price": 8999,
+        "unit": "/ person",
+        "details": "A private timber cabin with a wooded deck and a guided ridge walk."
+      }
+    ]
   },
   {
     "id": "coorg",
@@ -366,7 +621,8 @@
     "categories": [
       "Mountains",
       "Family",
-      "Adventure"
+      "Adventure",
+      "Pool"
     ],
     "highlights": [
       "Coffee estates",
@@ -378,7 +634,7 @@
     "gallery": [
       "assets/destinations/coorg.webp"
     ],
-    "summary": "Discover Coorg at your own pace, with coffee estates, forest scenery and thoughtfully planned time to explore.",
+    "summary": "Meet a grower in the coffee hills, taste a fresh roast and try a home-cooked Kodava dinner.",
     "itinerary": [
       {
         "day": 1,
@@ -397,9 +653,9 @@
       }
     ],
     "inclusions": [
-      "Illustrative accommodation plan",
-      "Trip coordination",
-      "Selected experiences as agreed with organizer"
+      "2 nights in your chosen accommodation",
+      "Daily breakfast",
+      "Estate walk and Kodava dinner"
     ],
     "exclusions": [
       "Flights or rail tickets unless agreed",
@@ -411,7 +667,21 @@
       "Travel, accessibility and weather conditions may affect the itinerary."
     ],
     "featured": false,
-    "rating": 4.9
+    "rating": 4.9,
+    "variants": [
+      {
+        "label": "Grower’s homestay",
+        "price": 6999,
+        "unit": "/ person",
+        "details": "A room on a working estate with a coffee tasting."
+      },
+      {
+        "label": "Plantation villa",
+        "price": 9999,
+        "unit": "/ person",
+        "details": "Stay in a pool villa and join a private roasting session."
+      }
+    ]
   },
   {
     "id": "hampi",
@@ -424,52 +694,69 @@
     "price": 6999,
     "categories": [
       "Culture",
-      "Adventure"
+      "Adventure",
+      "Camping",
+      "Trekking"
     ],
     "highlights": [
-      "Historic ruins",
-      "Boulder landscapes",
-      "Temple architecture"
+      "Heritage walk",
+      "Boulder trails",
+      "Farm cottages",
+      "Riverside camp"
     ],
     "image": "assets/destinations/hampi.webp",
     "imageAlt": "Landscape in Hampi",
     "gallery": [
       "assets/destinations/hampi.webp"
     ],
-    "summary": "Discover Hampi at your own pace, with historic ruins, boulder landscapes and thoughtfully planned time to explore.",
+    "summary": "Explore stone temples and boulder trails with a local guide, then retreat to a farm cottage or a riverside camp.",
     "itinerary": [
       {
         "day": 1,
-        "title": "Day 1",
-        "description": "Arrive and explore the riverbank."
+        "title": "The riverbank",
+        "description": "Settle in near the Tungabhadra and take an evening walk."
       },
       {
         "day": 2,
-        "title": "Day 2",
-        "description": "Discover the heritage precinct with local guidance."
+        "title": "Temple courtyards",
+        "description": "Walk the temple precincts and the old bazaar with your guide. Cottage guests cycle the farm lanes in the afternoon."
       },
       {
         "day": 3,
-        "title": "Day 3",
-        "description": "Sunrise views and departure."
+        "title": "Sunrise among boulders",
+        "description": "Head out early for a viewpoint walk and finish with breakfast."
       }
     ],
     "inclusions": [
-      "Illustrative accommodation plan",
-      "Trip coordination",
-      "Selected experiences as agreed with organizer"
+      "Two nights and breakfast",
+      "Local heritage guide",
+      "Viewpoint walk"
     ],
     "exclusions": [
-      "Flights or rail tickets unless agreed",
-      "Personal expenses and optional activities",
-      "Permits and transfers unless confirmed"
+      "Travel to the meeting point",
+      "Meals and activities outside your chosen plan",
+      "Personal expenses"
     ],
     "notes": [
       "Sample itinerary and starting price; subject to organizer confirmation.",
       "Travel, accessibility and weather conditions may affect the itinerary."
     ],
     "featured": false,
-    "rating": 4.8
+    "rating": 4.8,
+    "variants": [
+      {
+        "label": "Riverside camp",
+        "price": 6999,
+        "unit": "/ person",
+        "details": "Two nights at a tent site outside the heritage area and a guided walk."
+      },
+      {
+        "label": "Farm cottage",
+        "price": 8299,
+        "unit": "/ person",
+        "details": "A private farm cottage with a guided cycle ride through the countryside."
+      }
+    ]
   },
   {
     "id": "goa",
@@ -483,57 +770,75 @@
     "categories": [
       "Water",
       "Couples",
-      "Family"
+      "Family",
+      "Resorts",
+      "Pool",
+      "Boating"
     ],
     "highlights": [
-      "Beaches",
-      "Coastal villages",
-      "Local food"
+      "Beach stay",
+      "Pool villa",
+      "Sunset cruise",
+      "Heritage walk"
     ],
     "image": "assets/destinations/goa.webp",
     "imageAlt": "Landscape in Goa",
     "gallery": [
       "assets/destinations/goa.webp"
     ],
-    "summary": "Discover Goa at your own pace, with beaches, coastal villages and thoughtfully planned time to explore.",
+    "summary": "Stay near the beach or book a pool villa with friends. We arrange a sunset cruise and a walk through Panaji.",
     "itinerary": [
       {
         "day": 1,
-        "title": "Day 1",
-        "description": "Arrive and settle in."
+        "title": "Settle by the sea",
+        "description": "Check in and walk to the nearest beach for sunset."
       },
       {
         "day": 2,
-        "title": "Day 2",
-        "description": "Explore the coast and local cafes."
+        "title": "Old streets of Panaji",
+        "description": "Follow a local guide through Fontainhas and stop for a Goan lunch."
       },
       {
         "day": 3,
-        "title": "Day 3",
-        "description": "Enjoy a free day for beaches or optional activities."
+        "title": "Cruise at dusk",
+        "description": "Spend a free morning by the water before an evening cruise on the Mandovi."
       },
       {
         "day": 4,
-        "title": "Day 4",
-        "description": "Breakfast and departure."
+        "title": "Last beach walk",
+        "description": "Return from a morning stroll for breakfast and checkout."
       }
     ],
     "inclusions": [
-      "Illustrative accommodation plan",
-      "Trip coordination",
-      "Selected experiences as agreed with organizer"
+      "Three nights and breakfast",
+      "Guided Panaji walk",
+      "Sunset sailing"
     ],
     "exclusions": [
-      "Flights or rail tickets unless agreed",
-      "Personal expenses and optional activities",
-      "Permits and transfers unless confirmed"
+      "Travel to the meeting point",
+      "Meals and activities outside your chosen plan",
+      "Personal expenses"
     ],
     "notes": [
       "Sample itinerary and starting price; subject to organizer confirmation.",
       "Travel, accessibility and weather conditions may affect the itinerary."
     ],
     "featured": true,
-    "rating": 4.7
+    "rating": 4.7,
+    "variants": [
+      {
+        "label": "Coastal guesthouse",
+        "price": 9999,
+        "unit": "/ person",
+        "details": "Three nights near the beach and a shared river cruise."
+      },
+      {
+        "label": "Pool villa",
+        "price": 14500,
+        "unit": "/ person",
+        "details": "Private villa for your group, a pool and a sunset boat charter."
+      }
+    ]
   },
   {
     "id": "rann-of-kutch",
@@ -546,7 +851,8 @@
     "price": 11999,
     "categories": [
       "Culture",
-      "Adventure"
+      "Adventure",
+      "Camping"
     ],
     "highlights": [
       "Salt desert",
@@ -558,7 +864,7 @@
     "gallery": [
       "assets/destinations/rann-of-kutch.webp"
     ],
-    "summary": "Discover Rann of Kutch at your own pace, with salt desert, craft villages and thoughtfully planned time to explore.",
+    "summary": "Meet artisans in the villages around Bhuj and watch the evening light turn the salt flats pink.",
     "itinerary": [
       {
         "day": 1,
@@ -582,9 +888,9 @@
       }
     ],
     "inclusions": [
-      "Illustrative accommodation plan",
-      "Trip coordination",
-      "Selected experiences as agreed with organizer"
+      "3 nights in your chosen accommodation",
+      "Daily breakfast",
+      "Craft village tour"
     ],
     "exclusions": [
       "Flights or rail tickets unless agreed",
@@ -596,7 +902,21 @@
       "Travel, accessibility and weather conditions may affect the itinerary."
     ],
     "featured": false,
-    "rating": 4.9
+    "rating": 4.9,
+    "variants": [
+      {
+        "label": "Village bhunga",
+        "price": 11999,
+        "unit": "/ person",
+        "details": "Stay in a traditional round cottage and visit a craft workshop."
+      },
+      {
+        "label": "Desert tents",
+        "price": 15999,
+        "unit": "/ person",
+        "details": "A furnished seasonal tent with a guided sunset drive to the salt flats."
+      }
+    ]
   },
   {
     "id": "jaipur",
@@ -609,7 +929,8 @@
     "price": 11999,
     "categories": [
       "Culture",
-      "Family"
+      "Family",
+      "Resorts"
     ],
     "highlights": [
       "Forts",
@@ -621,7 +942,7 @@
     "gallery": [
       "assets/destinations/jaipur.webp"
     ],
-    "summary": "Discover Jaipur at your own pace, with forts, palaces and thoughtfully planned time to explore.",
+    "summary": "Walk the bazaars of the Pink City and explore the forts with a local storyteller.",
     "itinerary": [
       {
         "day": 1,
@@ -645,9 +966,9 @@
       }
     ],
     "inclusions": [
-      "Illustrative accommodation plan",
-      "Trip coordination",
-      "Selected experiences as agreed with organizer"
+      "3 nights in your chosen accommodation",
+      "Daily breakfast",
+      "Guided fort visit"
     ],
     "exclusions": [
       "Flights or rail tickets unless agreed",
@@ -659,7 +980,21 @@
       "Travel, accessibility and weather conditions may affect the itinerary."
     ],
     "featured": false,
-    "rating": 4.8
+    "rating": 4.8,
+    "variants": [
+      {
+        "label": "Old city haveli",
+        "price": 11999,
+        "unit": "/ person",
+        "details": "Courtyard rooms with a guided bazaar walk."
+      },
+      {
+        "label": "Heritage resort",
+        "price": 16499,
+        "unit": "/ person",
+        "details": "A poolside stay with a private block-printing workshop."
+      }
+    ]
   },
   {
     "id": "jaisalmer",
@@ -673,7 +1008,8 @@
     "categories": [
       "Culture",
       "Camping",
-      "Adventure"
+      "Adventure",
+      "Cabins"
     ],
     "highlights": [
       "Desert dunes",
@@ -685,7 +1021,7 @@
     "gallery": [
       "assets/destinations/jaisalmer.webp"
     ],
-    "summary": "Discover Jaisalmer at your own pace, with desert dunes, golden fort and thoughtfully planned time to explore.",
+    "summary": "Spend two nights inside the golden city and the last evening under canvas among the dunes.",
     "itinerary": [
       {
         "day": 1,
@@ -709,9 +1045,9 @@
       }
     ],
     "inclusions": [
-      "Illustrative accommodation plan",
-      "Trip coordination",
-      "Selected experiences as agreed with organizer"
+      "3 nights in your chosen accommodation",
+      "Daily breakfast",
+      "Old city walk and camp dinner"
     ],
     "exclusions": [
       "Flights or rail tickets unless agreed",
@@ -723,7 +1059,21 @@
       "Travel, accessibility and weather conditions may affect the itinerary."
     ],
     "featured": false,
-    "rating": 4.9
+    "rating": 4.9,
+    "variants": [
+      {
+        "label": "Dune camp",
+        "price": 12999,
+        "unit": "/ person",
+        "details": "A heritage guesthouse and a furnished desert tent with dinner."
+      },
+      {
+        "label": "Private desert suite",
+        "price": 17999,
+        "unit": "/ person",
+        "details": "A haveli stay and a larger tent with an ensuite bathroom and a private sunset drive."
+      }
+    ]
   },
   {
     "id": "varanasi",
@@ -736,7 +1086,8 @@
     "price": 8999,
     "categories": [
       "Culture",
-      "Water"
+      "Water",
+      "Boating"
     ],
     "highlights": [
       "Riverfront ghats",
@@ -748,7 +1099,7 @@
     "gallery": [
       "assets/destinations/varanasi.webp"
     ],
-    "summary": "Discover Varanasi at your own pace, with riverfront ghats, old city lanes and thoughtfully planned time to explore.",
+    "summary": "Take the old lanes to the ghats and spend a morning watching the river from a wooden boat.",
     "itinerary": [
       {
         "day": 1,
@@ -767,9 +1118,9 @@
       }
     ],
     "inclusions": [
-      "Illustrative accommodation plan",
-      "Trip coordination",
-      "Selected experiences as agreed with organizer"
+      "2 nights in your chosen accommodation",
+      "Daily breakfast",
+      "Old city walk and boat ride subject to river conditions"
     ],
     "exclusions": [
       "Flights or rail tickets unless agreed",
@@ -781,7 +1132,21 @@
       "Travel, accessibility and weather conditions may affect the itinerary."
     ],
     "featured": false,
-    "rating": 4.8
+    "rating": 4.8,
+    "variants": [
+      {
+        "label": "Lane guesthouse",
+        "price": 8999,
+        "unit": "/ person",
+        "details": "A family-run guesthouse and a shared morning boat ride."
+      },
+      {
+        "label": "Riverfront room",
+        "price": 11499,
+        "unit": "/ person",
+        "details": "A river-view room and a private boat with a local guide."
+      }
+    ]
   },
   {
     "id": "sikkim",
@@ -795,60 +1160,63 @@
     "categories": [
       "Mountains",
       "Culture",
-      "Family"
+      "Family",
+      "Trekking",
+      "Resorts"
     ],
     "highlights": [
-      "Mountain panoramas",
-      "Monasteries",
-      "Scenic drives"
+      "Mountain lodges",
+      "Monastery visits",
+      "Village walks",
+      "Local cooking"
     ],
     "image": "assets/destinations/sikkim.webp",
     "imageAlt": "Landscape in Sikkim",
     "gallery": [
       "assets/destinations/sikkim.webp"
     ],
-    "summary": "Discover Sikkim at your own pace, with mountain panoramas, monasteries and thoughtfully planned time to explore.",
+    "summary": "Stay with a family near Gangtok or choose a mountain lodge. Walk to monasteries and share a Sikkimese meal.",
     "itinerary": [
       {
         "day": 1,
-        "title": "Day 1",
-        "description": "Arrive at the gateway and transfer."
+        "title": "Gangtok",
+        "description": "Meet your driver and settle into your stay."
       },
       {
         "day": 2,
-        "title": "Day 2",
-        "description": "Acclimatize and explore local sights."
+        "title": "Market morning",
+        "description": "Visit the market and explore the town on foot."
       },
       {
         "day": 3,
-        "title": "Day 3",
-        "description": "Visit accessible monasteries and viewpoints."
+        "title": "Monastery day",
+        "description": "Visit a local monastery and its hillside paths."
       },
       {
         "day": 4,
-        "title": "Day 4",
-        "description": "Take a scenic mountain drive, subject to permits."
+        "title": "Mountain drive",
+        "description": "Stop at accessible viewpoints along the mountain road."
       },
       {
         "day": 5,
-        "title": "Day 5",
-        "description": "Relax and explore local culture."
+        "title": "Village kitchen",
+        "description": "Join a village walk, then sit down for a regional meal."
       },
       {
         "day": 6,
-        "title": "Day 6",
-        "description": "Departure."
+        "title": "Departure",
+        "description": "Meet your transfer after breakfast."
       }
     ],
     "inclusions": [
-      "Illustrative accommodation plan",
-      "Trip coordination",
-      "Selected experiences as agreed with organizer"
+      "Five nights with breakfast",
+      "Local sightseeing transfers",
+      "Guided village walk"
     ],
     "exclusions": [
-      "Flights or rail tickets unless agreed",
-      "Personal expenses and optional activities",
-      "Permits and transfers unless confirmed"
+      "Travel to the meeting point",
+      "Meals and activities outside your chosen plan",
+      "Personal expenses"
     ],
     "notes": [
       "Sample itinerary and starting price; subject to organizer confirmation.",
@@ -856,7 +1224,21 @@
       "Confirm current entry requirements, authorized transport and any required permits before booking."
     ],
     "featured": true,
-    "rating": 4.9
+    "rating": 4.9,
+    "variants": [
+      {
+        "label": "Village homestay",
+        "price": 21999,
+        "unit": "/ person",
+        "details": "Family-hosted rooms with a home cooking session."
+      },
+      {
+        "label": "Mountain lodge",
+        "price": 25999,
+        "unit": "/ person",
+        "details": "Valley-view rooms and private sightseeing transfers."
+      }
+    ]
   },
   {
     "id": "meghalaya",
@@ -870,67 +1252,84 @@
     "categories": [
       "Adventure",
       "Mountains",
-      "Water"
+      "Water",
+      "Trekking",
+      "Camping"
     ],
     "highlights": [
-      "Waterfalls",
+      "Waterfall trails",
       "Living root bridges",
-      "Forest walks"
+      "River camp",
+      "Village stays"
     ],
     "image": "assets/destinations/meghalaya.webp",
     "imageAlt": "Landscape in Meghalaya",
     "gallery": [
       "assets/destinations/meghalaya.webp"
     ],
-    "summary": "Discover Meghalaya at your own pace, with waterfalls, living root bridges and thoughtfully planned time to explore.",
+    "summary": "Explore the Khasi Hills from Shillong and Sohra. Walk to waterfalls and spend a night by the river.",
     "itinerary": [
       {
         "day": 1,
-        "title": "Day 1",
-        "description": "Arrive in Shillong region."
+        "title": "Arrival in Shillong",
+        "description": "Check in and explore the nearby market."
       },
       {
         "day": 2,
-        "title": "Day 2",
-        "description": "Explore scenic viewpoints."
+        "title": "Road to Sohra",
+        "description": "Pause for valley views along the way."
       },
       {
         "day": 3,
-        "title": "Day 3",
-        "description": "Visit waterfalls, subject to conditions."
+        "title": "Waterfall day",
+        "description": "Visit forest cascades with your guide, weather permitting."
       },
       {
         "day": 4,
-        "title": "Day 4",
-        "description": "Discover a guided living root bridge experience if suitable."
+        "title": "Root bridge walk",
+        "description": "Choose a route with your guide and walk to a living root bridge."
       },
       {
         "day": 5,
-        "title": "Day 5",
-        "description": "Enjoy local villages and a relaxed evening."
+        "title": "By the river",
+        "description": "Visit a riverside village and settle into a tent or nearby cottage."
       },
       {
         "day": 6,
-        "title": "Day 6",
-        "description": "Departure."
+        "title": "Return",
+        "description": "Travel back after breakfast."
       }
     ],
     "inclusions": [
-      "Illustrative accommodation plan",
-      "Trip coordination",
-      "Selected experiences as agreed with organizer"
+      "Five nights with breakfast",
+      "Local road transfers",
+      "Guided walks"
     ],
     "exclusions": [
-      "Flights or rail tickets unless agreed",
-      "Personal expenses and optional activities",
-      "Permits and transfers unless confirmed"
+      "Travel to the meeting point",
+      "Meals and activities outside your chosen plan",
+      "Personal expenses"
     ],
     "notes": [
       "Sample itinerary and starting price; subject to organizer confirmation.",
       "Travel, accessibility and weather conditions may affect the itinerary."
     ],
     "featured": false,
-    "rating": 5
+    "rating": 5,
+    "variants": [
+      {
+        "label": "River camp",
+        "price": 19999,
+        "unit": "/ person",
+        "details": "Four nights in guesthouses and a final night under canvas."
+      },
+      {
+        "label": "Hillside cottages",
+        "price": 23999,
+        "unit": "/ person",
+        "details": "Private cottage rooms throughout and a dedicated guide for the bridge walk."
+      }
+    ]
   },
   {
     "id": "rishikesh",
@@ -944,7 +1343,8 @@
     "categories": [
       "Adventure",
       "Water",
-      "Camping"
+      "Camping",
+      "Trekking"
     ],
     "highlights": [
       "River views",
@@ -956,7 +1356,7 @@
     "gallery": [
       "assets/destinations/rishikesh.webp"
     ],
-    "summary": "Discover Rishikesh at your own pace, with river views, mountain trails and thoughtfully planned time to explore.",
+    "summary": "Walk the riverfront and choose between a hillside camp and a cottage above the Ganges.",
     "itinerary": [
       {
         "day": 1,
@@ -980,9 +1380,9 @@
       }
     ],
     "inclusions": [
-      "Illustrative accommodation plan",
-      "Trip coordination",
-      "Selected experiences as agreed with organizer"
+      "3 nights in your chosen accommodation",
+      "Daily breakfast",
+      "Riverside orientation walk"
     ],
     "exclusions": [
       "Flights or rail tickets unless agreed",
@@ -994,7 +1394,21 @@
       "Travel, accessibility and weather conditions may affect the itinerary."
     ],
     "featured": false,
-    "rating": 4.8
+    "rating": 4.8,
+    "variants": [
+      {
+        "label": "Hillside tents",
+        "price": 11999,
+        "unit": "/ person",
+        "details": "A furnished tent and a short guided mountain walk."
+      },
+      {
+        "label": "River-view lodge",
+        "price": 15499,
+        "unit": "/ person",
+        "details": "A private lodge room, morning yoga and a guided forest walk."
+      }
+    ]
   },
   {
     "id": "manali",
@@ -1008,7 +1422,8 @@
     "categories": [
       "Mountains",
       "Adventure",
-      "Couples"
+      "Couples",
+      "Cabins"
     ],
     "highlights": [
       "Valley views",
@@ -1020,7 +1435,7 @@
     "gallery": [
       "assets/destinations/manali.webp"
     ],
-    "summary": "Discover Manali at your own pace, with valley views, mountain villages and thoughtfully planned time to explore.",
+    "summary": "Follow orchard paths into mountain villages and take a day trip along the valley.",
     "itinerary": [
       {
         "day": 1,
@@ -1049,9 +1464,9 @@
       }
     ],
     "inclusions": [
-      "Illustrative accommodation plan",
-      "Trip coordination",
-      "Selected experiences as agreed with organizer"
+      "4 nights in your chosen accommodation",
+      "Daily breakfast",
+      "Village walk and valley excursion"
     ],
     "exclusions": [
       "Flights or rail tickets unless agreed",
@@ -1063,7 +1478,21 @@
       "Travel, accessibility and weather conditions may affect the itinerary."
     ],
     "featured": false,
-    "rating": 4.9
+    "rating": 4.9,
+    "variants": [
+      {
+        "label": "Orchard homestay",
+        "price": 15999,
+        "unit": "/ person",
+        "details": "Family-hosted rooms with an orchard walk and local dinner."
+      },
+      {
+        "label": "Valley chalet",
+        "price": 20999,
+        "unit": "/ person",
+        "details": "A timber chalet with a private sightseeing drive and village guide."
+      }
+    ]
   },
   {
     "id": "spiti-valley",
@@ -1088,7 +1517,7 @@
     "gallery": [
       "assets/destinations/spiti-valley.webp"
     ],
-    "summary": "Discover Spiti Valley at your own pace, with high desert, monasteries and thoughtfully planned time to explore.",
+    "summary": "Journey through the high desert, stopping at village homes and hilltop monasteries along the way.",
     "itinerary": [
       {
         "day": 1,
@@ -1132,9 +1561,9 @@
       }
     ],
     "inclusions": [
-      "Illustrative accommodation plan",
-      "Trip coordination",
-      "Selected experiences as agreed with organizer"
+      "7 nights in your chosen accommodation",
+      "Daily breakfast",
+      "Road transfers and monastery visit"
     ],
     "exclusions": [
       "Flights or rail tickets unless agreed",
@@ -1147,7 +1576,21 @@
       "Confirm current entry requirements, authorized transport and any required permits before booking."
     ],
     "featured": false,
-    "rating": 5
+    "rating": 5,
+    "variants": [
+      {
+        "label": "Village homes",
+        "price": 28999,
+        "unit": "/ person",
+        "details": "Simple family rooms with shared road transfers and a local supper."
+      },
+      {
+        "label": "Private road trip",
+        "price": 36499,
+        "unit": "/ person",
+        "details": "A dedicated vehicle for your group and private rooms along the route."
+      }
+    ]
   },
   {
     "id": "ladakh",
@@ -1161,7 +1604,8 @@
     "categories": [
       "Mountains",
       "Adventure",
-      "Culture"
+      "Culture",
+      "Camping"
     ],
     "highlights": [
       "High-altitude landscapes",
@@ -1173,7 +1617,7 @@
     "gallery": [
       "assets/destinations/ladakh.webp"
     ],
-    "summary": "Discover Ladakh at your own pace, with high-altitude landscapes, monasteries and thoughtfully planned time to explore.",
+    "summary": "Base yourself in Leh for a few quiet days before exploring the mountain passes and valley villages.",
     "itinerary": [
       {
         "day": 1,
@@ -1212,9 +1656,9 @@
       }
     ],
     "inclusions": [
-      "Illustrative accommodation plan",
-      "Trip coordination",
-      "Selected experiences as agreed with organizer"
+      "6 nights in your chosen accommodation",
+      "Daily breakfast",
+      "Local sightseeing and road transfers"
     ],
     "exclusions": [
       "Flights or rail tickets unless agreed",
@@ -1227,7 +1671,21 @@
       "Confirm current entry requirements, authorized transport and any required permits before booking."
     ],
     "featured": true,
-    "rating": 5
+    "rating": 5,
+    "variants": [
+      {
+        "label": "Leh & valley",
+        "price": 29999,
+        "unit": "/ person",
+        "details": "A guesthouse in Leh and a valley homestay with shared transport."
+      },
+      {
+        "label": "Valley glamping",
+        "price": 38999,
+        "unit": "/ person",
+        "details": "Boutique rooms in Leh, a furnished valley tent and private sightseeing transfers."
+      }
+    ]
   },
   {
     "id": "kashmir",
@@ -1241,67 +1699,84 @@
     "categories": [
       "Mountains",
       "Couples",
-      "Family"
+      "Family",
+      "Boating",
+      "Cabins"
     ],
     "highlights": [
-      "Lakes",
-      "Mountain valleys",
-      "Gardens"
+      "Dal Lake shikara",
+      "Houseboat",
+      "Pine walks",
+      "Valley cottages"
     ],
     "image": "assets/destinations/kashmir.webp",
     "imageAlt": "Landscape in Kashmir",
     "gallery": [
       "assets/destinations/kashmir.webp"
     ],
-    "summary": "Discover Kashmir at your own pace, with lakes, mountain valleys and thoughtfully planned time to explore.",
+    "summary": "Watch the evening settle over Dal Lake, then head into the valleys for pine walks and mountain stays.",
     "itinerary": [
       {
         "day": 1,
-        "title": "Day 1",
-        "description": "Arrive in Srinagar."
+        "title": "Srinagar",
+        "description": "Arrive at the lake and join a shikara ride before dusk."
       },
       {
         "day": 2,
-        "title": "Day 2",
-        "description": "Explore gardens and lakeside scenery."
+        "title": "Garden paths",
+        "description": "Walk through the gardens and return to the lakeshore."
       },
       {
         "day": 3,
-        "title": "Day 3",
-        "description": "Visit an accessible valley destination."
+        "title": "Into the valley",
+        "description": "Drive to Pahalgam with stops for tea and photographs."
       },
       {
         "day": 4,
-        "title": "Day 4",
-        "description": "Enjoy mountain views, subject to conditions."
+        "title": "Pine forests",
+        "description": "Take a guided woodland walk when conditions allow."
       },
       {
         "day": 5,
-        "title": "Day 5",
-        "description": "Relax or choose optional local experiences."
+        "title": "Back to Srinagar",
+        "description": "Browse the craft shops before a final lakeside evening."
       },
       {
         "day": 6,
-        "title": "Day 6",
-        "description": "Departure."
+        "title": "Departure",
+        "description": "Enjoy breakfast before your transfer."
       }
     ],
     "inclusions": [
-      "Illustrative accommodation plan",
-      "Trip coordination",
-      "Selected experiences as agreed with organizer"
+      "Five nights with breakfast",
+      "Shikara ride",
+      "Road transfers between stays"
     ],
     "exclusions": [
-      "Flights or rail tickets unless agreed",
-      "Personal expenses and optional activities",
-      "Permits and transfers unless confirmed"
+      "Travel to the meeting point",
+      "Meals and activities outside your chosen plan",
+      "Personal expenses"
     ],
     "notes": [
       "Sample itinerary and starting price; subject to organizer confirmation.",
       "Travel, accessibility and weather conditions may affect the itinerary."
     ],
     "featured": true,
-    "rating": 4.9
+    "rating": 4.9,
+    "variants": [
+      {
+        "label": "Lake & valley",
+        "price": 22999,
+        "unit": "/ person",
+        "details": "A guesthouse in Srinagar, a shikara ride and a mountain lodge."
+      },
+      {
+        "label": "Houseboat & chalet",
+        "price": 28999,
+        "unit": "/ person",
+        "details": "One night on a carved wooden houseboat, lakeside rooms and a private valley chalet."
+      }
+    ]
   },
   {
     "id": "lakshadweep",
@@ -1315,7 +1790,8 @@
     "categories": [
       "Water",
       "Couples",
-      "Adventure"
+      "Adventure",
+      "Boating"
     ],
     "highlights": [
       "Turquoise lagoons",
@@ -1327,7 +1803,7 @@
     "gallery": [
       "assets/destinations/lakshadweep.webp"
     ],
-    "summary": "Discover Lakshadweep at your own pace, with turquoise lagoons, island life and thoughtfully planned time to explore.",
+    "summary": "Stay close to the lagoon for slow island mornings and guided time on the water.",
     "itinerary": [
       {
         "day": 1,
@@ -1356,9 +1832,9 @@
       }
     ],
     "inclusions": [
-      "Illustrative accommodation plan",
-      "Trip coordination",
-      "Selected experiences as agreed with organizer"
+      "4 nights in your chosen accommodation",
+      "Daily breakfast",
+      "Hosted island walk"
     ],
     "exclusions": [
       "Flights or rail tickets unless agreed",
@@ -1371,7 +1847,21 @@
       "Confirm current entry requirements, authorized transport and any required permits before booking."
     ],
     "featured": false,
-    "rating": 4.9
+    "rating": 4.9,
+    "variants": [
+      {
+        "label": "Island guesthouse",
+        "price": 24999,
+        "unit": "/ person",
+        "details": "A guesthouse room with a hosted island walk."
+      },
+      {
+        "label": "Lagoon cottage",
+        "price": 31999,
+        "unit": "/ person",
+        "details": "A beachfront cottage and a guided glass-bottom boat outing when available."
+      }
+    ]
   },
   {
     "id": "andaman",
@@ -1385,7 +1875,8 @@
     "categories": [
       "Water",
       "Family",
-      "Couples"
+      "Couples",
+      "Pool"
     ],
     "highlights": [
       "Beaches",
@@ -1397,7 +1888,7 @@
     "gallery": [
       "assets/destinations/andaman.webp"
     ],
-    "summary": "Discover Andaman at your own pace, with beaches, island scenery and thoughtfully planned time to explore.",
+    "summary": "Island-hop from Port Blair to a beach retreat with time for a guided snorkelling outing.",
     "itinerary": [
       {
         "day": 1,
@@ -1431,9 +1922,9 @@
       }
     ],
     "inclusions": [
-      "Illustrative accommodation plan",
-      "Trip coordination",
-      "Selected experiences as agreed with organizer"
+      "5 nights in your chosen accommodation",
+      "Daily breakfast",
+      "Island transfers and coastal walk"
     ],
     "exclusions": [
       "Flights or rail tickets unless agreed",
@@ -1446,6 +1937,20 @@
       "Confirm current entry requirements, authorized transport and any required permits before booking."
     ],
     "featured": false,
-    "rating": 4.9
+    "rating": 4.9,
+    "variants": [
+      {
+        "label": "Beach guesthouse",
+        "price": 26999,
+        "unit": "/ person",
+        "details": "A guesthouse near the sand with a guided coastal walk."
+      },
+      {
+        "label": "Pool resort",
+        "price": 33999,
+        "unit": "/ person",
+        "details": "A resort with pool access and a guided snorkelling outing in suitable conditions."
+      }
+    ]
   }
 ]

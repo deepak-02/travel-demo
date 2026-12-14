@@ -1,17 +1,19 @@
 import { Link } from 'react-router-dom';
-import { ArrowUp, ArrowUpRight, Globe, Instagram, Twitter, Youtube } from 'lucide-react';
-import { asset, credits, labels, site } from '../../app/content';
+import { ArrowUp, ArrowUpRight, Facebook, Instagram, Youtube } from 'lucide-react';
+import { asset, labels, site } from '../../app/content';
 
 const socialIcons = {
   instagram: Instagram,
   youtube: Youtube,
-  twitter: Twitter,
-  globe: Globe,
+  facebook: Facebook,
 };
 
 export function Footer() {
   const scrollTop = () => {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    window.scrollTo({
+      top: 0,
+      behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth',
+    });
   };
 
   return (
@@ -27,13 +29,9 @@ export function Footer() {
             <p className="micro">{site.brand.location}</p>
             {site.contact.social.length > 0 && (
               <div className="footer-social" aria-label="Social media">
-                {site.contact.social.map(item => {
-                  const Icon = socialIcons[item.icon as keyof typeof socialIcons] ?? Globe;
-                  return item.href.startsWith('/') ? (
-                    <Link key={item.label} to={item.href} className="icon-button" aria-label={item.label}>
-                      <Icon size={17} />
-                    </Link>
-                  ) : (
+                {site.contact.social.map((item) => {
+                  const Icon = socialIcons[item.icon as keyof typeof socialIcons];
+                  return (
                     <a
                       key={item.label}
                       href={item.href}
@@ -41,6 +39,7 @@ export function Footer() {
                       rel="noopener noreferrer"
                       className="icon-button"
                       aria-label={item.label}
+                      title={item.label}
                     >
                       <Icon size={17} />
                     </a>
@@ -51,16 +50,17 @@ export function Footer() {
           </div>
           <nav aria-label={labels.footerAria}>
             <p className="eyebrow">Navigation</p>
-            {site.navigation.map(item => (
+            {site.navigation.map((item) => (
               <Link to={item.path} key={item.path}>
                 {item.label}
               </Link>
             ))}
-            <Link to="/about#photo-credits">{labels.photoCredits}</Link>
+            <Link to="/about#locations">Where we host</Link>
+            <Link to="/about#guests">Guest stories</Link>
           </nav>
           <div>
             <p className="eyebrow">{labels.contact}</p>
-            <p>{site.contact.displayPhone}</p>
+            <p>Kerala &amp; beyond</p>
             <Link className="button outline" to="/about#enquiry">
               {labels.plan}
               <ArrowUpRight size={15} />
@@ -70,15 +70,21 @@ export function Footer() {
 
         <div className="footer-wordmark" aria-hidden="true">
           <span>{site.brand.name}</span>
-          <button type="button" className="icon-button footer-top" onClick={scrollTop} aria-label="Back to top">
+          <button
+            type="button"
+            className="icon-button footer-top"
+            onClick={scrollTop}
+            aria-label="Back to top"
+          >
             <ArrowUp size={18} />
           </button>
         </div>
 
         <div className="footer-bottom">
-          <span>© {new Date().getFullYear()} {site.brand.fullName}</span>
+          <span>
+            © {new Date().getFullYear()} {site.brand.fullName}
+          </span>
           <span>{site.brand.demo ? labels.footer : ''}</span>
-          <span>{credits.length} photo credits</span>
         </div>
       </div>
     </footer>

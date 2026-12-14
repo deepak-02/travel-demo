@@ -1,23 +1,5 @@
 [
   {
-    "path": "assets/hero/aurora-cabin.webp",
-    "title": "Aurora Borealis over Kirkenes, Norway.jpg",
-    "author": "Stefan Stefancik",
-    "source": "https://commons.wikimedia.org/wiki/File:Aurora_Borealis_over_Kirkenes,_Norway.jpg",
-    "license": "CC0",
-    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "width": 3840,
-    "height": 2563,
-    "originalWidth": 7360,
-    "originalHeight": 4912,
-    "changes": "Converted to WebP and resized without enlargement; displayed with responsive cropping and visual overlays.",
-    "responsive": [
-      640,
-      1280,
-      1920
-    ]
-  },
-  {
     "path": "assets/destinations/vattavada.webp",
     "title": "Koviloor-Village of temples-WUS07322.jpg",
     "author": "Rainer Halama",

@@ -1,11 +1,33 @@
 [
   {
-    "id": "vattavada",
-    "title": "Vattavada",
+    "id": "tealodge",
+    "destinationId": "munnar",
+    "title": "Munnar",
     "category": "South India",
-    "image": "assets/destinations/vattavada.webp",
-    "alt": "Landscape in Vattavada",
-    "caption": "Tea country"
+    "kind": "Stays",
+    "image": "assets/stories/tealodge.webp",
+    "alt": "Balcony and tea table overlooking sunlit Munnar tea gardens",
+    "caption": "Hillside suite"
+  },
+  {
+    "id": "campfire",
+    "destinationId": "suryanelli",
+    "title": "Suryanelli",
+    "category": "South India",
+    "kind": "Guests",
+    "image": "assets/stories/campfire.webp",
+    "alt": "Five guests sharing tea around a campfire overlooking the valley",
+    "caption": "Campfire evening"
+  },
+  {
+    "id": "forestpool",
+    "destinationId": "wayanad",
+    "title": "Wayanad",
+    "category": "South India",
+    "kind": "Stays",
+    "image": "assets/stories/forestpool.webp",
+    "alt": "An infinity pool beside a waterfall and forest villa",
+    "caption": "Waterfall villa"
   },
   {
     "id": "munnar",
@@ -13,7 +35,59 @@
     "category": "South India",
     "image": "assets/destinations/munnar.webp",
     "alt": "Landscape in Munnar",
-    "caption": "Tea gardens"
+    "caption": "Tea gardens",
+    "destinationId": "munnar",
+    "kind": "Scenery"
+  },
+  {
+    "id": "camp",
+    "destinationId": "vattavada",
+    "title": "Vattavada",
+    "category": "South India",
+    "kind": "Camping",
+    "image": "assets/hero/camp.webp",
+    "alt": "Canvas tents and a timber cabin at twilight in the hills",
+    "caption": "A-frame cabin"
+  },
+  {
+    "id": "boating",
+    "destinationId": "alappuzha",
+    "title": "Alappuzha",
+    "category": "South India",
+    "kind": "Guests",
+    "image": "assets/stories/boating.webp",
+    "alt": "Two friends on a covered boat on the Kerala backwaters",
+    "caption": "Shikara ride"
+  },
+  {
+    "id": "houseboat",
+    "destinationId": "alappuzha",
+    "title": "Alappuzha",
+    "category": "South India",
+    "kind": "Stays",
+    "image": "assets/hero/alappuzha.webp",
+    "caption": "Houseboat",
+    "alt": "A traditional houseboat gliding along a palm-lined backwater at dawn"
+  },
+  {
+    "id": "ridge",
+    "destinationId": "kolukkumalai",
+    "title": "Kolukkumalai",
+    "category": "South India",
+    "kind": "Guests",
+    "image": "assets/stories/ridge.webp",
+    "alt": "Three friends above the clouds at a tea estate viewpoint",
+    "caption": "Sunrise trek"
+  },
+  {
+    "id": "vattavada",
+    "title": "Vattavada",
+    "category": "South India",
+    "image": "assets/destinations/vattavada.webp",
+    "alt": "Landscape in Vattavada",
+    "caption": "Hill village",
+    "destinationId": "vattavada",
+    "kind": "Scenery"
   },
   {
     "id": "wayanad",
@@ -21,7 +95,9 @@
     "category": "South India",
     "image": "assets/destinations/wayanad.webp",
     "alt": "Landscape in Wayanad",
-    "caption": "Forest trails"
+    "caption": "Forest trails",
+    "destinationId": "wayanad",
+    "kind": "Scenery"
   },
   {
     "id": "alappuzha",
@@ -29,7 +105,9 @@
     "category": "South India",
     "image": "assets/destinations/alappuzha.webp",
     "alt": "Landscape in Alappuzha",
-    "caption": "Backwater cruise"
+    "caption": "Backwater cruise",
+    "destinationId": "alappuzha",
+    "kind": "Scenery"
   },
   {
     "id": "ooty",
@@ -37,7 +115,9 @@
     "category": "South India",
     "image": "assets/destinations/ooty.webp",
     "alt": "Landscape in Ooty",
-    "caption": "Botanical gardens"
+    "caption": "Botanical gardens",
+    "destinationId": "ooty",
+    "kind": "Scenery"
   },
   {
     "id": "kodaikanal",
@@ -45,7 +125,9 @@
     "category": "South India",
     "image": "assets/destinations/kodaikanal.webp",
     "alt": "Landscape in Kodaikanal",
-    "caption": "Pine forests"
+    "caption": "Pine forests",
+    "destinationId": "kodaikanal",
+    "kind": "Scenery"
   },
   {
     "id": "coorg",
@@ -53,7 +135,9 @@
     "category": "South India",
     "image": "assets/destinations/coorg.webp",
     "alt": "Landscape in Coorg",
-    "caption": "Coffee estates"
+    "caption": "Coffee estates",
+    "destinationId": "coorg",
+    "kind": "Scenery"
   },
   {
     "id": "hampi",
@@ -61,7 +145,9 @@
     "category": "South India",
     "image": "assets/destinations/hampi.webp",
     "alt": "Landscape in Hampi",
-    "caption": "Historic ruins"
+    "caption": "Historic ruins",
+    "destinationId": "hampi",
+    "kind": "Scenery"
   },
   {
     "id": "goa",
@@ -69,7 +155,9 @@
     "category": "West India",
     "image": "assets/destinations/goa.webp",
     "alt": "Landscape in Goa",
-    "caption": "Beaches"
+    "caption": "Beaches",
+    "destinationId": "goa",
+    "kind": "Scenery"
   },
   {
     "id": "rann-of-kutch",
@@ -77,7 +165,9 @@
     "category": "West India",
     "image": "assets/destinations/rann-of-kutch.webp",
     "alt": "Landscape in Rann of Kutch",
-    "caption": "Salt desert"
+    "caption": "Salt desert",
+    "destinationId": "rann-of-kutch",
+    "kind": "Scenery"
   },
   {
     "id": "jaipur",
@@ -85,7 +175,9 @@
     "category": "West India",
     "image": "assets/destinations/jaipur.webp",
     "alt": "Landscape in Jaipur",
-    "caption": "Forts"
+    "caption": "Forts",
+    "destinationId": "jaipur",
+    "kind": "Scenery"
   },
   {
     "id": "jaisalmer",
@@ -93,7 +185,9 @@
     "category": "West India",
     "image": "assets/destinations/jaisalmer.webp",
     "alt": "Landscape in Jaisalmer",
-    "caption": "Desert dunes"
+    "caption": "Desert dunes",
+    "destinationId": "jaisalmer",
+    "kind": "Scenery"
   },
   {
     "id": "varanasi",
@@ -101,7 +195,9 @@
     "category": "North India",
     "image": "assets/destinations/varanasi.webp",
     "alt": "Landscape in Varanasi",
-    "caption": "Riverfront ghats"
+    "caption": "Riverfront ghats",
+    "destinationId": "varanasi",
+    "kind": "Scenery"
   },
   {
     "id": "sikkim",
@@ -109,7 +205,9 @@
     "category": "Northeast India",
     "image": "assets/destinations/sikkim.webp",
     "alt": "Landscape in Sikkim",
-    "caption": "Mountain panoramas"
+    "caption": "Mountain panoramas",
+    "destinationId": "sikkim",
+    "kind": "Scenery"
   },
   {
     "id": "meghalaya",
@@ -117,7 +215,9 @@
     "category": "Northeast India",
     "image": "assets/destinations/meghalaya.webp",
     "alt": "Landscape in Meghalaya",
-    "caption": "Waterfalls"
+    "caption": "Waterfalls",
+    "destinationId": "meghalaya",
+    "kind": "Scenery"
   },
   {
     "id": "rishikesh",
@@ -125,7 +225,9 @@
     "category": "North India",
     "image": "assets/destinations/rishikesh.webp",
     "alt": "Landscape in Rishikesh",
-    "caption": "River views"
+    "caption": "River views",
+    "destinationId": "rishikesh",
+    "kind": "Scenery"
   },
   {
     "id": "manali",
@@ -133,7 +235,9 @@
     "category": "North India",
     "image": "assets/destinations/manali.webp",
     "alt": "Landscape in Manali",
-    "caption": "Valley views"
+    "caption": "Valley views",
+    "destinationId": "manali",
+    "kind": "Scenery"
   },
   {
     "id": "spiti-valley",
@@ -141,7 +245,9 @@
     "category": "North India",
     "image": "assets/destinations/spiti-valley.webp",
     "alt": "Landscape in Spiti Valley",
-    "caption": "High desert"
+    "caption": "High desert",
+    "destinationId": "spiti-valley",
+    "kind": "Scenery"
   },
   {
     "id": "ladakh",
@@ -149,7 +255,9 @@
     "category": "North India",
     "image": "assets/destinations/ladakh.webp",
     "alt": "Landscape in Ladakh",
-    "caption": "High-altitude landscapes"
+    "caption": "High-altitude landscapes",
+    "destinationId": "ladakh",
+    "kind": "Scenery"
   },
   {
     "id": "kashmir",
@@ -157,7 +265,9 @@
     "category": "North India",
     "image": "assets/destinations/kashmir.webp",
     "alt": "Landscape in Kashmir",
-    "caption": "Lakes"
+    "caption": "Lakes",
+    "destinationId": "kashmir",
+    "kind": "Scenery"
   },
   {
     "id": "lakshadweep",
@@ -165,7 +275,9 @@
     "category": "Islands",
     "image": "assets/destinations/lakshadweep.webp",
     "alt": "Landscape in Lakshadweep",
-    "caption": "Turquoise lagoons"
+    "caption": "Turquoise lagoons",
+    "destinationId": "lakshadweep",
+    "kind": "Scenery"
   },
   {
     "id": "andaman",
@@ -173,6 +285,8 @@
     "category": "Islands",
     "image": "assets/destinations/andaman.webp",
     "alt": "Landscape in Andaman",
-    "caption": "Beaches"
+    "caption": "Beaches",
+    "destinationId": "andaman",
+    "kind": "Scenery"
   }
 ]

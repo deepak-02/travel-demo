@@ -1,17 +1,111 @@
-import { credits, faq, labels, site, team } from '../app/content';
+import { Locations } from '../components/travel/Locations';
+import { GuestStories } from '../components/travel/GuestStories';
+import { Link } from 'react-router-dom';
+import { ArrowUpRight, TentTree, Footprints, House, CarFront, UsersRound } from 'lucide-react';
+import { faq, labels, site, team, packages, money } from '../app/content';
 import { PageHero } from '../components/travel/PageHero';
 import { Enquiry } from '../components/travel/Enquiry';
 import { Photo } from '../components/ui/Photo';
 import { SectionHeading } from '../components/ui/Section';
 import { Reveal } from '../motion/Reveal';
 
+const services = [
+  {
+    icon: TentTree,
+    title: 'Camping & A-frame cabins',
+    description:
+      'Sleep in a furnished tent or a private cabin. We arrange bedding, evening tea, dinner and breakfast, plus a campfire when conditions allow.',
+  },
+  {
+    icon: Footprints,
+    title: 'Guided treks',
+    description:
+      'Choose a gentle walk past Vattavada’s farms or a longer ridge trek. We match your group with a guide and confirm trail access before you set off.',
+  },
+  {
+    icon: House,
+    title: 'Resorts & private villas',
+    description:
+      'Tell us who’s sharing a room and what you’d like to wake up to. We shortlist tea estate resorts, family cottages and whole villas within your budget.',
+  },
+  {
+    icon: CarFront,
+    title: 'Sunrise jeep trips',
+    description:
+      'We coordinate an early pickup in Suryanelli, a local jeep to Kolukkumalai and a breakfast stop on the way back.',
+  },
+  {
+    icon: UsersRound,
+    title: 'Group getaways',
+    description:
+      'For reunions and team outings, we organize shared transport, room assignments, group meals and a mix of activities with time to unwind.',
+  },
+];
+const camp = packages.find((trip) => trip.id === 'vattavada')!;
+
 export default function About() {
-  const page = site.pages.about;
-  return <><PageHero {...page} />
-    <section className="section story"><Reveal><p className="eyebrow">{site.brand.location}</p><h2>{page.storyTitle}</h2><p className="lead">{page.story}</p></Reveal><Photo path={page.image} alt="" /></section>
-    <section className="section"><SectionHeading eyebrow={page.eyebrow} title={labels.team} /><div className="values-grid">{team.map((member, i) => <Reveal key={member.name} delay={i * .1}><article className="team-card glass"><Photo path={member.image} alt="" /><p className="eyebrow">{member.role}</p><h3>{member.name}</h3><p className="lead">{member.bio}</p></article></Reveal>)}</div></section>
-    <section className="section faq"><SectionHeading eyebrow={labels.faqEyebrow} title={labels.faq} /><div className="faq-list">{faq.map(item => <details key={item.q}><summary>{item.q}</summary><p>{item.a}</p></details>)}</div></section>
-    <Enquiry />
-    <section className="section" id="photo-credits"><details className="credit-panel glass"><summary>{labels.photoCredits} ({credits.length})</summary>{credits.length === 0 && <p>Photo files have not yet been imported. Run the photo setup command in the README.</p>}{credits.map(credit => <article className="credit" key={credit.path}><a href={credit.source} target="_blank" rel="noreferrer">{credit.title}</a><p>{credit.author} · <a href={credit.licenseUrl} target="_blank" rel="noreferrer">{credit.license}</a> · {credit.width} × {credit.height}</p><p>{credit.changes}</p></article>)}</details></section>
-  </>;
+  return (
+    <>
+      <div className="crew-hero">
+        <PageHero {...site.pages.about} />
+      </div>
+      <section className="section hosts">
+        <SectionHeading eyebrow="The people behind Roamwild" title={labels.team} />
+        <div className="host-list">
+          {team.map((member, i) => (
+            <Reveal key={member.name} delay={i * 0.08}>
+              <article>
+                <p className="eyebrow">{member.role}</p>
+                <h3>{member.name}</h3>
+                <p className="lead">{member.bio}</p>
+              </article>
+            </Reveal>
+          ))}
+        </div>
+      </section>
+      <div className="services">
+        <section className="section" id="services">
+          <Reveal className="camp">
+            <Photo
+              path="assets/hero/camp.webp"
+              alt="Tents and an A-frame cabin overlooking the hills at dusk"
+            />
+            <div>
+              <p className="eyebrow">Vattavada · 1 night</p>
+              <h3>Hillside camping</h3>
+              <Link className="button outline" to="/package/vattavada">
+                From {money(camp.price)} per person <ArrowUpRight size={17} />
+              </Link>
+            </div>
+          </Reveal>
+          <div>
+            <SectionHeading eyebrow="Our services" title="What we organize" />
+            {services.map(({ icon: Icon, title, description }) => (
+              <article key={title}>
+                <Icon size={26} strokeWidth={1.45} aria-hidden="true" />
+                <div>
+                  <h3>{title}</h3>
+                  <p>{description}</p>
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
+      </div>
+      <Locations />
+      <GuestStories />
+      <section className="section faq">
+        <SectionHeading eyebrow={labels.faqEyebrow} title={labels.faq} />
+        <div className="faq-list">
+          {faq.map((item) => (
+            <details key={item.q}>
+              <summary>{item.q}</summary>
+              <p>{item.a}</p>
+            </details>
+          ))}
+        </div>
+      </section>
+      <Enquiry />
+    </>
+  );
 }

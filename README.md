@@ -1,6 +1,6 @@
 # Roamwild — travel-demo
 
-A frontend-only cinematic travel operator demo. Roamwild is a provisional fictional brand, not a trademark-cleared name. The five page templates cover Home, Explore, Package Details, Gallery, and About & Enquiries. Twenty-two editable sample journeys include the four Kerala destinations, the Himalayas, Lakshadweep and Andaman.
+A frontend-only cinematic travel operator demo. Roamwild is a provisional fictional brand, not a trademark-cleared name. The five page templates cover Home, Explore, Package Details, Gallery, and About & Enquiries. There are 24 sample destinations with selectable stays and activities. All prices, reviews and guest profiles are fictional.
 
 ## Run locally
 
@@ -13,7 +13,7 @@ npm run photos:check
 npm run dev
 ```
 
-Open the local address printed by Vite. The application itself has no backend, API requests for content, database, forms, or authentication. The photo importer is a **development-time** utility only, not runtime code. The source archive does not contain the downloaded photo binaries or `node_modules` because external downloads were unavailable in the build environment. It includes a curated, real-photo source manifest instead of generated landscape substitutes. Missing assets display an explicit missing-photo state. The importer records credits and outputs local WebP files with responsive derivatives. Some source files may fall below true 4K; no image is artificially upscaled. Run `npm run photos -- --strict-4k` and `npm run photos:check -- --strict-4k` to reject lower-resolution assets. Use `--replace` to replace an existing imported asset, and update the manifest with alternative verified photos if needed. Review composition, attribution and all imported photos before public deployment.
+Open the local address printed by Vite. The application itself has no backend, API requests for content, database, forms, or authentication. The photo importer is a **development-time** utility only, not runtime code. The included artwork and imported images live in public/assets. Missing assets display an explicit missing-photo state. The importer records credits and outputs local WebP files with responsive derivatives. Some source files may fall below true 4K; no image is artificially upscaled. Run `npm run photos -- --strict-4k` and `npm run photos:check -- --strict-4k` to reject lower-resolution assets. Use `--replace` to replace an existing imported asset, and update the manifest with alternative verified photos if needed. Review composition, attribution and all imported photos before public deployment.
 
 ```bash
 npm test
@@ -24,25 +24,25 @@ npm run preview
 
 ## Technology
 
-React 19, TypeScript, Vite, React Router, Three.js, GSAP + ScrollTrigger, Lenis, Lucide React, CSS with design tokens and glass surfaces. The Three.js renderer creates an animated light field over a locally sourced aurora photograph; a separate lazy-loaded particle renderer samples text geometry. GSAP handles reveal and pointer/scroll parallax animations; Lenis uses the GSAP ticker. Motion is adaptive to reduced-motion preference and pointer capability. WebGL effects release GPU resources on unmount.
+React 19, TypeScript, Vite, React Router, GSAP with ScrollTrigger, Lenis, Lucide React and CSS. The hero uses layered images, video and 3D transforms. The site supports reduced motion.
 
 ## Content editing
 
-All business content lives in `data/`. All images used by the site are referenced via paths relative to `public/`, e.g. `assets/destinations/munnar.webp`. Data is imported by Vite at build time. Edit JSON and rebuild to deploy changes.
+Package and contact data lives in `data/`. Edit the sample guest quotes in `src/components/travel/GuestStories.tsx`. All images used by the site are referenced via paths relative to `public/`, e.g. `assets/destinations/munnar.webp`. Data is imported by Vite at build time. Edit JSON and rebuild to deploy changes.
 
 | File | Responsibility |
 | --- | --- |
 | `site.json` | Brand, contact, theme, nav, hero, page copy, home sections, feature flags, UI labels |
-| `packages.json` | All 22 trips, pricing, itinerary, image paths, categories, optional variants |
+| `packages.json` | All 24 trips, pricing, itineraries, images, categories and plan variants |
 | `gallery.json` | Image paths, titles, captions and categories |
-| `team.json` | Organizer roles, biographies and local image paths |
+| `team.json` | Organizer names, roles and biographies |
 | `faq.json` | FAQ copy |
 | `photo-sources.json` | Curated Commons file titles for the optional import utility |
-| `photo-credits.json` | Actual imported photo authors, licenses, sizes, derivative widths and source URLs |
+| `photo-credits.json` | Imported photo authors, licenses, sizes, responsive widths and sources. Published via the HTML license link. |
 
-To change a photograph, copy the replacement into `public/assets/` and update the path in the appropriate JSON record. Add or update its attribution in `photo-credits.json`. For manually supplied images, omit `responsive` unless the corresponding `-640.webp`, `-1280.webp`, and `-1920.webp` files exist. The hero uses an authentic photograph of the aurora over a cottage in Norway as conceptual brand imagery, not an Indian tour destination. It is not the exact Nordlys photo. The original asset was unavailable. Team icons are intentionally role illustrations, not fake people or travel photos.
+To change a photograph, copy the replacement into `public/assets/` and update the path in the appropriate JSON record. Add or update its attribution in `photo-credits.json`. For manually supplied images, omit `responsive` unless the corresponding `-640.webp`, `-1280.webp`, and `-1920.webp` files exist. The team, stay and guest scenes are demo illustrations in `public/assets/hero/` and `public/assets/stories/`. Story images need a 660px preview next to the full WebP file. Each package gallery path must have a matching entry in `gallery.json`.
 
-To enable real booking, set `brand.demo` to false and supply verified `contact.phone` and `contact.whatsapp` values (international number format) in `site.json`. Until then, booking opens an accessible preview with a copyable message, never a random recipient. Prices and itineraries are fictional. The site includes no fake ratings or bookings.
+To enable real booking, set `brand.demo` to false and supply verified `contact.phone` and `contact.whatsapp` values (international number format) in `site.json`. Until then, booking opens an accessible preview with a copyable message, never a random recipient. Prices and itineraries are fictional. Replace sample ratings and guest stories with approved content before public use. Set the Instagram, Facebook and YouTube links under `contact.social` to verified profile URLs. The defaults open platform homepages.
 
 ## Project organization
 
@@ -53,7 +53,7 @@ travel-demo/
   src/app/              Router, typed content access and application shell
   src/components/       Layout, shared UI and travel-specific components
   src/features/         Booking and gallery interaction modules
-  src/motion/           Three.js, GSAP, Lenis, reduced-motion utilities
+  src/motion/           GSAP, Lenis, reduced-motion utilities
   src/pages/            Five lazy-loaded React page templates
   src/styles/           Base tokens, reusable component styles, page layouts
   scripts/              Local photo import and verification scripts

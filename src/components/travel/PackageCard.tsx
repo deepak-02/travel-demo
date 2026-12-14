@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { ArrowUpRight, Star } from 'lucide-react';
-import { labels, money, type TravelPackage } from '../../app/content';
+import { labels, money, site, type TravelPackage } from '../../app/content';
 import { Parallax } from '../../motion/Parallax';
 import { Photo } from '../ui/Photo';
 
@@ -13,7 +13,7 @@ export function PackageCard({ trip }: { trip: TravelPackage; }) {
       <Link className="package-link glass-frame" to={`/package/${trip.id}`} viewTransition>
         <div className="card-picture parallax-scroll">
           <div className="parallax-depth">
-            <Photo path={trip.image} alt={trip.imageAlt} />
+            <Photo path={site.hero.scenes.some(scene=>scene.id===trip.id)?'assets/hero/'+trip.id+'.webp':trip.image} alt={trip.imageAlt} />
           </div>
         </div>
         <div className="card-shade" />

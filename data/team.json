@@ -1,20 +1,17 @@
 [
   {
-    "name": "Trip coordination",
-    "role": "Demo team role",
-    "bio": "Plans the route, coordinates the journey and keeps travellers informed.",
-    "image": "assets/team/coordination.svg"
+    "name": "Anjali Nair",
+    "role": "Trip planner",
+    "bio": "Anjali is the first person you’ll hear from. She works out your route, splits the costs per person and sends the pickup plan to your group."
   },
   {
-    "name": "Local experiences",
-    "role": "Demo team role",
-    "bio": "Connects visitors with local culture and thoughtful experiences.",
-    "image": "assets/team/experiences.svg"
+    "name": "Joel Thomas",
+    "role": "Trek leader",
+    "bio": "Joel matches the trail to your pace. He leads morning walks, checks the weather and lines up local jeep drivers for sunrise trips."
   },
   {
-    "name": "Traveller support",
-    "role": "Demo team role",
-    "bio": "Answers questions and helps tailor journeys before departure.",
-    "image": "assets/team/support.svg"
+    "name": "Meera Das",
+    "role": "Camp host",
+    "bio": "Meera gets the tents ready, pairs families with the right rooms and checks with the kitchen about everything from vegetarian meals to birthday cakes."
   }
 ]

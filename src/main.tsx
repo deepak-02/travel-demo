@@ -6,6 +6,9 @@ import { site } from './app/content';
 import './styles/base.css';
 import './styles/components.css';
 import './styles/pages.css';
+import './styles/tea.css';
+import './styles/journeys.css';
+import './styles/album.css';
 
 for (const [name, value] of Object.entries(site.theme)) {
   document.documentElement.style.setProperty(`--${name}`, value);

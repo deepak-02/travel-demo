@@ -1,11 +1,12 @@
-import { lazy, Suspense, useEffect, useRef } from 'react';
-import { Link, Route, Routes, useLocation } from 'react-router-dom';
+import { lazy, Suspense, useEffect } from 'react';
+import { Link, Route, Routes } from 'react-router-dom';
 import { Header } from '../components/layout/Header';
 import { Footer } from '../components/layout/Footer';
 import { BookingProvider } from '../features/booking/Booking';
+import { usePageTransition, PageReady } from '../motion/PageTransition';
 import { SmoothScroll } from '../motion/SmoothScroll';
-import { gsap, ScrollTrigger, useReducedMotion } from '../motion/runtime';
-import { labels, packages, site } from './content';
+import { gsap, useReducedMotion } from '../motion/runtime';
+import { labels, site } from './content';
 
 const Home = lazy(() => import('../pages/Home'));
 const Explore = lazy(() => import('../pages/Explore'));
@@ -13,37 +14,11 @@ const Package = lazy(() => import('../pages/Package'));
 const Gallery = lazy(() => import('../pages/Gallery'));
 const About = lazy(() => import('../pages/About'));
 
-function RouteMotion() {
-  const location = useLocation();
+function ScrollProgress() {
   const reduced = useReducedMotion();
-  const previousPath = useRef('');
-  useEffect(() => {
-    if (location.pathname !== previousPath.current) {
-      previousPath.current = location.pathname;
-      if (!location.hash) window.scrollTo(0, 0);
-      const current = packages.find(trip => location.pathname === `/package/${trip.id}`);
-      document.title = current ? `${current.title} | ${site.brand.name}` : site.seo.title;
-    }
-    let frame = 0;
-    let attempts = 0;
-    const settle = () => {
-      if (location.hash) {
-        const target = document.getElementById(location.hash.slice(1));
-        if (target) { target.scrollIntoView({ behavior: reduced ? 'instant' : 'smooth' }); ScrollTrigger.refresh(); return; }
-      } else if (document.querySelector('main h1')) { ScrollTrigger.refresh(); return; }
-      if (++attempts < 120) frame = requestAnimationFrame(settle);
-    };
-    frame = requestAnimationFrame(settle);
-    return () => cancelAnimationFrame(frame);
-  }, [location.pathname, location.hash, reduced]);
   useEffect(() => {
     if (reduced) return;
     const context = gsap.context(() => {
-      gsap.fromTo(
-        '.route-stage',
-        { opacity: 0.35, y: 14 },
-        { opacity: 1, y: 0, duration: 0.65, ease: 'power3.out', clearProps: 'transform,opacity' },
-      );
       gsap.to('.scroll-progress-bar', {
         scaleX: 1,
         ease: 'none',
@@ -56,21 +31,31 @@ function RouteMotion() {
       });
     });
     return () => context.revert();
-  }, [location.pathname, reduced]);
+  }, [reduced]);
   return null;
 }
 
 export function App() {
+  const transition = usePageTransition();
   return (
     <BookingProvider>
-      <SmoothScroll />
-      <RouteMotion />
+      <SmoothScroll scroll={transition.scroll} />
+      <div ref={transition.mist} className="page-mist" aria-hidden="true" />
+      <ScrollProgress />
       <div className="scroll-progress-bar" aria-hidden="true" />
-      <a href="#main-content" className="skip-link">{labels.skip}</a>
+      <a href="#main-content" className="skip-link">
+        {labels.skip}
+      </a>
       <Header />
       <main id="main-content" className="route-stage">
-        <Suspense fallback={<div className="loading" role="status">{labels.loading}</div>}>
-          <Routes>
+        <Suspense
+          fallback={
+            <div className="loading" role="status">
+              {labels.loading}
+            </div>
+          }
+        >
+          <Routes location={transition.page}>
             <Route path="/" element={<Home />} />
             <Route path="/explore" element={<Explore />} />
             <Route path="/package/:id" element={<Package />} />
@@ -82,11 +67,14 @@ export function App() {
                 <section className="section empty">
                   <h1>{site.pages.notFound.title}</h1>
                   <p>{site.pages.notFound.description}</p>
-                  <Link className="button primary" to="/explore">{labels.back}</Link>
+                  <Link className="button primary" to="/explore">
+                    {labels.back}
+                  </Link>
                 </section>
               }
             />
           </Routes>
+          <PageReady {...transition} />
         </Suspense>
       </main>
       <Footer />
