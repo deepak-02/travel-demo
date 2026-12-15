@@ -9,6 +9,7 @@ import './styles/pages.css';
 import './styles/tea.css';
 import './styles/journeys.css';
 import './styles/album.css';
+import './styles/operators.css';
 
 for (const [name, value] of Object.entries(site.theme)) {
   document.documentElement.style.setProperty(`--${name}`, value);

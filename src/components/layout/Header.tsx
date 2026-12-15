@@ -73,7 +73,13 @@ export function Header() {
             {item.label}
           </NavLink>
         ))}
+        <NavLink className="operator-link" to={designPath} viewTransition>
+          For operators
+        </NavLink>
       </nav>
+      <Link className="operator-mobile" to={designPath} viewTransition>
+        For operators <ArrowUpRight size={14} aria-hidden />
+      </Link>
 
       <Link className="button primary nav-action" to={isDesign ? "/" : "/about#enquiry"} viewTransition>
         {isDesign ? 'Try the demo' : labels.plan}
