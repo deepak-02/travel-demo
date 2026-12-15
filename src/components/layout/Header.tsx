@@ -1,3 +1,4 @@
+import { designPath } from '../../app/design';
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { NavLink, Link, useLocation } from 'react-router-dom';
 import { ArrowUpRight, Menu, X } from 'lucide-react';
@@ -12,6 +13,7 @@ export function Header() {
   });
   const navRef = useRef<HTMLElement>(null);
   const location = useLocation();
+  const isDesign = location.pathname === designPath;
 
   useEffect(() => setOpen(false), [location.key]);
 
@@ -73,8 +75,8 @@ export function Header() {
         ))}
       </nav>
 
-      <Link className="button primary nav-action" to="/about#enquiry" viewTransition>
-        {labels.plan}
+      <Link className="button primary nav-action" to={isDesign ? "/" : "/about#enquiry"} viewTransition>
+        {isDesign ? 'Try the demo' : labels.plan}
         <ArrowUpRight size={15} />
       </Link>
 

@@ -1,3 +1,4 @@
+import { designPath } from './design';
 import { lazy, Suspense, useEffect } from 'react';
 import { Link, Route, Routes } from 'react-router-dom';
 import { Header } from '../components/layout/Header';
@@ -8,6 +9,7 @@ import { SmoothScroll } from '../motion/SmoothScroll';
 import { gsap, useReducedMotion } from '../motion/runtime';
 import { labels, site } from './content';
 
+const TravelDesign = lazy(() => import('../pages/TravelDesign'));
 const Home = lazy(() => import('../pages/Home'));
 const Explore = lazy(() => import('../pages/Explore'));
 const Package = lazy(() => import('../pages/Package'));
@@ -56,6 +58,7 @@ export function App() {
           }
         >
           <Routes location={transition.page}>
+            <Route path={designPath} element={<TravelDesign />} />
             <Route path="/" element={<Home />} />
             <Route path="/explore" element={<Explore />} />
             <Route path="/package/:id" element={<Package />} />

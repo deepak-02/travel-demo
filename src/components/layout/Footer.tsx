@@ -1,3 +1,4 @@
+import { designPath } from '../../app/design';
 import { Link } from 'react-router-dom';
 import { ArrowUp, ArrowUpRight, Facebook, Instagram, Youtube } from 'lucide-react';
 import { asset, labels, site } from '../../app/content';
@@ -57,6 +58,7 @@ export function Footer() {
             ))}
             <Link to="/about#locations">Where we host</Link>
             <Link to="/about#guests">Guest stories</Link>
+            <Link to={designPath}>For travel organisers</Link>
           </nav>
           <div>
             <p className="eyebrow">{labels.contact}</p>

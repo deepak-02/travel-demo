@@ -1,3 +1,4 @@
+import { designPath, designTitle, designDescription } from '../app/design';
 import { useLayoutEffect, useRef, useState } from 'react';
 import type Lenis from 'lenis';
 import { useLocation } from 'react-router-dom';
@@ -63,7 +64,9 @@ export function PageReady({
     mounted.current = true;
     previous.current = page;
     const current = packages.find((trip) => page.pathname === '/package/' + trip.id);
-    document.title = current ? current.title + ' | ' + site.brand.name : site.seo.title;
+    const design = page.pathname === designPath;
+    document.querySelector('meta[name="description"]')?.setAttribute('content', design ? designDescription : site.seo.description);
+    document.title = design ? designTitle : current ? current.title + ' | ' + site.brand.name : site.seo.title;
     const anchor = page.hash && document.getElementById(page.hash.slice(1));
     if (changed || anchor || navigateTop) {
       const y = anchor ? anchor.getBoundingClientRect().top + window.scrollY - 90 : 0;
